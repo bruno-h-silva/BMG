@@ -1,0 +1,59 @@
+[device1]
+tags=device1
+platformName= android
+deviceName= Samsung Galaxy S22 Ultra
+platformVersion=12.0
+
+[device2]
+tags=device2
+platformName= android
+deviceName= Google Pixel 7 Pro
+platformVersion=13.0
+
+[device3]
+tags=device3
+platformName= android
+deviceName= OnePlus 9
+platformVersion=11.0
+
+[device4]
+tags=device4
+platformName= android
+deviceName= Samsung Galaxy A10
+platformVersion=9.0
+
+[device5]
+tags=device5
+platformName= android
+deviceName= Motorola Moto G9 Play
+platformVersion=10.0
+
+[device6]
+tags=device6
+platformName= android
+deviceName= Xiaomi Redmi Note 11
+platformVersion=11.0
+
+[device7]
+tags=device7
+platformName= android
+deviceName= Google Pixel 3
+platformVersion=9.0
+
+[device8]
+tags=device8
+platformName= android
+deviceName: Samsung Galaxy Tab S8
+platformVersion: 12.0
+
+[device9]
+tags=device9
+platformName= android
+deviceName= Motorola Moto G71 5G
+platformVersion=11.0
+
+[device10]
+tags=device10
+platformName= android
+deviceName= Samsung Galaxy J7 Prime
+platformVersion=8.1

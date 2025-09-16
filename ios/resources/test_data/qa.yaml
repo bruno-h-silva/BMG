@@ -1,0 +1,2001 @@
+###################### MASSAS DE QA ###########################################
+user:
+  senha: 159357
+  senha_errada: 123456
+  senha_cartao: 1593
+  senha_errada_cartao: 1234
+
+login:
+    name: login_valido
+    cpf: 101.867.555-89
+    cpf_ct05: 707.538.286-18
+    cpf_ct13: 740.348.591-21
+    cpf_ct14: 746.531.231-01
+    cpf_ct15: 623.332.636-28
+    cpf_ct16: 969.520.628-07
+    cpf_ct18: 612.586.618-10
+    cpf_ct23: 827.834.834-08
+    cpf_ct24: 411.354.932-00
+    cpf_ct28: 634.416.555-32
+    cpf_ct29: 608.466.826-72
+    cpf_ct30: 208.084.949-29
+    cpf_ct31: 884.874.285-84
+    cpf_ct35: 736.326.525-97
+    cpf_ct36: "017.314.059-95"
+    cpf_ct37: "078.296.538-52"
+    cpf_ct38: 569.822.419-63
+    cpf_token_sms: 841.324.244-48   
+    cpf_token_cvv: 427.706.343-80
+    cpf_invalido: 381.930.830-07
+    token_sms: 444444
+    token_cvv: 537
+    senha_4: 1593
+    senha: 159357
+    senha_cartao: 888888
+    senha_invalida: 123456
+    mensagem:
+      logar_com_sucesso: Olá  
+      senha_incorreta: CPF ou senha incorretos
+      cpf_invalido: CPF Inválido.
+      senha_invalida: Senha Inválida
+      cpf_ou_senha_invalido: CPF ou senha inválidos. Tente novamente. 
+      token_com_sucesso_sms: Código validado com sucesso
+      token_com_sucesso_cvv: Cartão validado com sucesso
+
+home:
+  cpf_ct001:  052.742.099-98
+  cpf_ct002: 186.726.690-37
+  cpf_ct003: 185.744.288-17
+  cpf_ct004: 402.925.207-94
+  cpf_ct006: 651.662.021-04
+  cpf_ct007: 638.516.679-13 
+  cpf_ct008: 415.778.958-00
+  cpf_ct009: 068.128.038-71
+  cpf_ct010: 031.631.424-27
+  cpf_ct025: "050.766.080-39"
+  cpf_ct026: 955.380.491-83
+  cpf_ct033: 411.738.449-02
+  cpf_ct039: 558.494.319-34
+  cpf_ct040: 709.443.884-26
+  cpf_ct041: 188.760.931-84
+  cpf_ct042: 297.170.995-70
+  cpf_ct044: 214.425.702-70
+  cpf_ct045: 020.428.549-64
+  cpf_ct046: 172.468.611-90
+  cpf_ct047: 734.317.978-06
+  cpf_ct048: 739.691.417-53
+  cpf_ct049: 912.292.766-29
+  cpf_ct050: "013.233.794-01"
+  cpf_ct051: 569.822.419-63
+  cpf_ct052: 32857667868
+  senha: 159357
+  cep: 04850220
+  mensagem:
+    dados_alterados_sucesso: Dados alterados com sucesso
+    menu_tela_planos_benefícios: Planos de Benefícios  
+    menu_tela_loja_virtual_bmg: Loja Virtual Bmg
+    menu_tela_mgm_chip: BMG Chip
+    menu_dicas_seguranca: Dicas de Segurança
+    menu_imposto_renda: Imposto de Renda
+    menu_extrato_consolidado: Extrato Consolidado
+    menu_meus_limites_pix: Meus limites de Pix
+    menu_config_biometria: Configurar Biometria
+    trazer_dinheiro: Escolha sua forma de trazer dinheiro para sua conta Bmg
+    plano_atual: Plano atual
+    atendimento_whatsapp: Atendimento via WhatsApp
+    menu_meus_limites_pix: Meus limites Pix
+    menu_config_biometria: Configurar biometria
+    duvidas_frequentes: Abaixo estão as dúvidas frequentes de nosso clientes
+
+onboarding:
+    nome: joao
+    nome_invalido: CARALHO
+    name: cadastro_valido
+    cpf: 168.792.430-96
+    cpf_continuar_cadastro_nome: 687.517.140-60
+    cpf_cadastro_iniciado: 135.011.430-87
+    cpf_cadastrado: 177.027.541-09
+    cpf_dados_pessoais: 551.268.630-53
+    cpf_politicamente_exposta: 522.804.670-46
+    cpf_ct25: 536.840.950-87
+    cpf_ct26: 342.356.920-46
+    cpf_ct27: 615.020.460-08
+    cpf_ct28: 519.213.880-99
+    cpf_ct31: 220.722.290-06
+    cpf_ct32: 707.781.340-16
+    cpf_ct33: 962.553.940-93
+    cpf_ct34: 236.018.850-00
+    cpf_ct36: 796.152.950-00
+    cpf_ct37: 036.700.300-77
+    cpf_ct39: 354.036.260-69
+    cpf_ct47: 424.985.110-91
+    cpf_ct49: 887.104.840-78
+    cpf_ct50: 154.163.220-63
+    cpf_ct52: 567.052.100-52
+    cpf_ct54: 708.254.740-43
+    cpf_conta_reprovada: 060.504.600-00
+    email: aline.marra@bancobmg.com.br
+    token_valido: 4
+    token_invalido: 5
+    cpf_invalido: 381.930.830-07
+    email_invalido: XYZ@bancobmg.com
+    email_incorreto: XYZ@bancobmg
+    celular_invalido: 669.555.556-66
+    celular_valido : 31985442851
+    cep_unico: 39814000
+    cep_nao_unico: 04850220
+    cep_unico_bairro: Pavão
+    cep_unico_numero: 157
+    cep_unico_logradouro: Avenida Pavão
+    cep_invalido: 55555555
+    nome_da_mae: Maria Aparecida da Silva
+    nome_completo: Gustavo Pereira Marques
+    data_nascimento: 12051990
+    valor_renda: 5000000
+    celular_primeiros_digitos: 98544
+    data_habilitacao: 07082010
+    numero_habilitacao: 1112131415
+    url:
+      url_banco_central: bcb.gov.br, segura
+      url_banco_central_bs: bcb.gov.br, secure
+    mensagem: 
+      digite_seu_celular: Digite seu Celular
+      cpf_invalido: CPF inválido.
+      pq_inf_cpf_email_cel: Por que informar o CPF, número de celular, CEP, enviar foto de documento e selfie?
+      reenvio_do_código: Reenvio do código
+      informe_seu_email: Informe seu e-mail
+      faltaram_informaçoes: Faltaram algumas informações.
+      preencher_todos_campo: Preencha todos os campos necessários para continuar.
+      algo_deu_errado: Ops..
+      voce_ja_e_cliente: Você já é um cliente :)
+      cliente_bmg: Verificamos que você já é um cliente BMG. Deseja acessar sua conta?
+      fala_p_mim_como_te_chamar: Fala pra mim, como você gostaria que eu te chamasse?
+      escreva_aqui_sua_msg: Escreva aqui sua mensagem
+      abertura_de_conta: para agilizar o processo de abertura de conta, vou precisar que você me envie a foto de um documento de identificação.
+      informe_outro_nome: Desculpe-me, informe outro nome pelo qual gostaria de ser chamado     
+      foto_documento: Você precisa me enviar a foto de um documento de identificação, pode ser o RG ou CNH.
+      qual_dispositivo: Para continuar com a abertura de conta, selecione por qual dispositivo deseja receber o código de confirmação.
+      telefone_celular: Telefone celular
+      msg_email: E-mail
+      onde_voce_parou: Dizer como prefere ser chamado.
+      voce_parou_aqui_documento: Enviar documentos de identificação.
+      onde_voce_estava: Onde você estava
+      seu_nome_é: Seu nome é joao;
+      email_invalido: E-mail inválido. Por favor, verifique seus dados e tente novamente
+      saber_estado_documento: preciso saber qual é o estado em que foi emitido seu documento
+      fluxo_endereco: Para continuar, fala para mim o CEP de onde você mora
+      qual_sua_renda: Qual é a sua renda mensal?
+      politicamente_exposta: Hora de saber se você é uma pessoa politicamente exposta
+      mensagem_CEP: fala para mim o CEP
+      plano_beneficios: Além da Conta Digital, você tem à sua disposição o Plano gratuito do nosso Programa de Benefícios
+      voce_nasceu_no_brasil: Me conta mais sobre você! Você nasceu no Brasil?
+      qual_estado_voce_nasceu: E em qual estado você nasceu?
+      natural_qual_municipio: Você é natural de qual município?
+      orgao_emissor: Qual é o orgão emissor
+      data_emissao: Qual é a data de emissão
+      renda_mensal: Qual é a sua renda mensal?
+      relacao_ppe: Qual é sua relação como pessoa politicamente exposta?
+      fluxo_ppe: Hora de saber se você é uma pessoa politicamente exposta
+      dados_apagados: Deu certo! Seus dados foram apagados
+      exibicao_dos_termos: também é importante que você leia e aceite os Termos de adesão para continuar
+      termo_comunicacao: Termo de comunicação do WhatsApp
+      cep_nao_encontrado: Seu cep não foi encontrado
+      senha_invalida: Preciso que insira uma senha válida de acordo com os padrões de segurança.
+      carteira_habitacao: Qual é o número da sua carteira de habilitação?
+      fluxo_senha_terminamos: Viu como foi fácil? Seu cadastro foi concluído e estamos trabalhando na análise dos dados.
+      vamos_continuar:  Que bom que voltou! Vamos continuar de onde paramos?
+      cadastro_reprovado: Fizemos uma análise dos dados que você enviou e, infelizmente, não temos como abrir a sua conta neste momento.
+    dicas:
+      tire_o_documento: Tire o documento do plástico e o centralize;
+      local_iluminado: Bata a foto em um local bem iluminado e não utilize flash;
+      nao_deixe_o_dedo_aparecer: Não deixe seu dedo aparecer, hein;
+      dentro_da_validade: O documento deve estar dentro do prazo de validade legal;
+      ordem_de_tirar_foto: Tire foto da frente, depois do verso do documento. Você também pode tirar uma foto única com ele aberto.
+      
+pix:
+  name: login_valido
+  cpf: 68351044571
+  cpf_saldo_1000: 50327648848
+  cvv_saldo_1000: 037
+  cpf_saldo_1000_sem_cartao: 16871359672
+  cpf_saldo_0: 51643735993
+  cpf_chaves_pix: 70731046943
+  cpf_com_transacoes: 23525921780  
+  senha: 159357
+  token_sms: 444444
+  token_cvv: 623
+  valor_pix_01: 01
+  valor_pix: 10
+  valor_pix_100: 10000
+  valor_pix_maior_que_saldo: 3.000,00
+  valor_pix_maior_que_cartao: 10.000,00
+  senha_cartao_pix: 1593
+  mensagem:
+    pix_valor_menor_que_0: Digite seu celular Para continuar, você precisa escolher um valor abaixo de {Valor do pix – R$ 0,01}
+    titulo_usar_saldo: Primeiro, quanto você quer usar do saldo da conta?
+    completar_com_cartao: Complete com o Cartão de Crédito
+    como_deseja_pagar: Selecione como deseja pagar
+    Minhas_chaves_pix: Minhas chaves
+    pix_cadastre_e_gerencie: Cadastre e gerencie
+    Ver_minhas_chaves: Ver minhas chaves
+    Extrato_sem_lancamentos: Não existem lançamentos
+    Extrato_com_lancamentos: Pagamento Pix
+
+duda:
+  pix:
+    cpf:  147.771.634-31
+    cpf_ct22: 962.663.102-36
+    cpf_ct23: 707.125.835-05
+    cpf_ct24: 426.982.548-07
+    cpf_ct25: 962.146.942-20
+    cpf_ct26: 548.701.238-51
+    cpf_ct27: 927.053.576-29
+    cpf_ct28: 426.982.548-07
+    senha: 159357
+    pesquisar_pix: pix
+    receber_pix: Receber Pix
+    enviar_pix: Enviar Pix
+    pagar_com_qrcode: Pagar com QR Code
+    ajustar_limite_pix: Ajustar limite Pix
+    cadastrar_chave_pix: Cadastrar chave
+    gerenciar_chave_pix: Gerenciar chaves Pix
+    menu_inicial_duda: O que você quer fazer?
+    cpf17:  102.293.827-46
+    cpf18:  555.092.088-30
+    cpf19:  142.324.239-40
+    cpf20:  341.135.946-35
+    cpf21:  532.708.699-24
+    mensagem:
+      cancelamento_pix: Você sabia que é muito fácil cancelar o agendamento do seu Pix?
+      whatsapp: Agora irei te direcionar para o nosso chat via WhatsApp!
+      faq_reclamacao: você pode abrir uma reclamação
+      url_banco: bcb.gov.br/acessoinformacao/registrar_reclamacao
+      tela_cadastrar_chave_pix: Escolha qual tipo de chave você quer criar
+      tela_minhas_chaves: Minhas chaves
+      tela_meus_limites_pix: Meus limites Pix
+      tela_pix_contatos: Sua lista de contatos Pix
+      pergunta_opções_pix: O que você quer fazer?
+      faq_pix: fácil, rápido, seguro e gratuito
+      fez_ou_recebeu_pix: Fez ou recebeu um Pix e ele não caiu na conta?
+      duda_despedida: Tudo bem! Se precisar, é só chamar!
+      faq_mensagem: Automacao, você sabe né, o Pix é fácil, rápido, seguro
+      txt_agora_nao:  Agora não
+      hint_pix: Com o Pix você pode realizar transferências e pagamentos com mais rapidez e facilidade
+
+  cdb:
+    cpf: 177.027.541-09
+    senha: 159357
+    pesquisar_super_poup: super poup
+    pesquisar_CDB_Pos_e_Pre: CDB Pós e Pré
+    mensagem:
+      faq_super_poup: O CDB Super Poup é um investimento seguro e parecido com a Poupança, mas com rendimento histórico mais alto.
+      despedida_duda: Tudo bem! Se precisar, é só chamar!
+      investimentos_em_destaque: Investimentos em destaque
+      faq_CDB_Pos_e_Pre: O CDB, certificado de depósito bancário, é um título em que o cliente empresta o valor ao banco e recebe juros no período aplicado.
+  transferencia:
+    cpf: 340.572.870-35
+    senha: 159357
+    pesquisar_transferencia: Transferência
+    transferencia_ted: Transferir via TED
+    transferencia_pix: Transferir via PIX
+    transferencia_finalizar: Finalizar
+    mensagem:
+      tela_transferencia: Transferências
+      tela_pix_contatos: Sua lista de contatos Pix
+      duda_despedida: Tudo bem! Se precisar, é só chamar!
+  recarga:
+    cpf: 528-664-441-40
+    senha: 159357
+    pesquisar_recarga_celular: recarga de celular
+    botao_quero_fazer_uma_recarga:  Quero fazer uma recarga
+    mensagem:
+      tela_walkthrough_recarga: Recarga de Celular 
+      
+  poupa_pra_mim:
+    cpf1: 847.798.569-30
+    cpf_poupa_pra_mim1: 998.063.724-25
+    cpf_poupa_pra_mim2: 424.869.698-37
+    senha: 159357
+    pesquisar: Cancelar Poupa pra Mim
+    pesquisar_poupa: poupa pra mim
+    faq: Quer um jeito mais fácil para guardar dinheiro? Por isso nós criamos o Poupa Pra Mim, um serviço que te mostrará que poupar pode ser tão fácil quanto jogar moedas num cofrinho!
+  debito_automatico:
+    cpf: 878.051.869-95
+    cpf_com_cartao_credito: 70731046943
+    senha: 159357
+    pesquisar: debito automatico
+    mensagem:
+      mensagem_faq: Não se preocupe! Iremos te encaminhar para um de nossos especialistas para te ajudar com esta solicitação
+      mensagem_cartao_indisponivel: Poxa, infelizmente o cartão adicional não está disponível para o seu cartão.
+      mensagem_add_cartão_credito: Selecione o cartão que deseja colocar em débito automático
+      mensagem_cadastro_cancelado: Cadastro em andamento do débito automático foi cancelado com sucesso.
+      mensagem_voce_nao_possui_cartoes: Você não possui cartões que possa cadastrar em débito automático
+      
+  dados_pessoais:
+    cpf: 34987217473
+    cpf_ct10: 403.699.449-25
+    cpf_ct12: 148.614.409-80
+    cpf_ct13: 359.821.603-34
+    senha: 159357
+    cpf7: 23970390605
+    cpf8: 94076454790
+    cpf_cartao_preparacao: 45697985436    
+    alterar_meus_dados_pessoais: Quero alterar meus dados
+    pesquisar_alterar_dados: Alterar dados pessoais
+    pesquisar_alterar_renda: Alterar renda
+    tela_alterar_dados: Alterar
+    alterar_senha: Alterar senha
+    mensagem:
+      faq: Mudar as informações do seu cadastro é muito simples
+      faq_lembrete: Mantenha seus dados cadastrais sempre atualizados. Assim, podemos entrar em contato quando necessário para enviar promoções e novidades do Bmg pra você
+      faq_trocar_senha: Você deve trocar sua senha periodicamente, isso garante uma segurança maior ainda
+      hint_alterar_senha: a senha do seu cartão Bmg, também usada para as compras que você realiza quando vai no mercado, padaria, farmácia e a moça do caixa pergunta
+      despedida_duda: Tudo bem! Se precisar, é só chamar!
+      cartao_bloqueado: o cartão selecionado se encontra bloqueado
+      nenhum_cartao: você não possui nenhum cartão
+      nao_consigo_alterar: Para confirmar a alteração dos seus dados, é preciso fazer a validação do token
+      saber_mais_token: O Token é uma chave eletrônica
+  
+  aviso_viagem:
+    cpf: 63599986290
+    senha: 159357
+    pesquisa: Aviso viagem
+    botao_menu: Menu inicial
+    botao_finalizar: Finalizar
+    mensagem:
+      FAQ: E o melhor, mesmo em viagens para o exterior você recebe cashback e pontua no Programa Mastercard
+
+  open_finance:
+    cpf1: 968.459.055-50
+    cpf2: 341.889.869-64
+    senha: 159357
+    pesquisa: Open Finance
+    url: bancobmg.com.br/open-banking/
+    mensagem:
+      faq: O Open Finance é uma tecnologia onde você pode permitir que todos os bancos
+
+  cancelamentos:
+    cpf: 74810786889
+    senha: 159357
+    pesquisar_cancelamentos: Cancelamentos
+    mensagem:
+      FAQ: Lamento que você esteja pensando em cancelar seu produto.
+      whatsapp: Agora irei te direcionar para o nosso chat via WhatsApp!
+
+  transbordo:
+    cpf: 349.872.174-73
+    cpf_ct02: 183.949.243-01
+    cpf_ct03: 078.567.161-77
+    cpf_ct04: 212.561.971-73
+    cpf_ct05: 020.929.218-00
+    cpf_ct06: 921.786.583-42
+    cpf_ct07: 816.679.444-60
+    cpf_ct08: 287.168.299-21
+    cpf_ct09: 812.044.530-98
+    cpf_ct10: 086.473.059-49
+    cpf_ct11: 105.896.247-76
+    cpf_ct12: 568.722.415-78
+    cpf_ct13: 157.718.957-41
+    cpf_ct14: 365.523.585-20
+    cpf_ct15: 620.272.593-17
+    cpf_ct16: 641.866.673-90
+    cpf_ct17: 967.988.641-71
+    cpf_ct18: 275.856.652-45
+    cpf_ct19: 917.955.350-83
+    cpf_ct20: 008.168.323-58
+    cpf_ct21: 711.346.110-72
+    cpf_ct22: 289.184.398-30
+    cpf_ct23: 991.181.803-96
+    cpf_ct24: 945.272.049-20
+    cpf_ct25: 884.548.498-07
+    cpf_ct26: 727.965.158-50
+    cpf_ct27: 574.895.608-02
+    cpf_ct28: 467.093.826-64
+    cpf_ct29: 173.647.017-53
+    cpf_ct30: 335.399.289-87
+    cpf_ct31: 403.989.973-30
+    cpf_ct32: 439.420.550-66
+    cpf_ct33: 404.609.793-02
+    cpf_ct34: 255.096.163-34
+    cpf_ct35: 396.567.178-21
+    cpf_ct36: 187.486.683-03
+    cpf_ct37: 036.071.368-82
+    cpf_ct38: 055.959.093-82
+    cpf_ct39: 351.375.059-51
+    cpf_ct40: 888.343.618-06
+    cpf_ct41: 263.341.081-23
+    cpf_ct42: 369.344.572-93
+    cpf_ct43: 574.844.675-88
+    cpf_ct44: 685.944.563-79
+    cpf_cartao: 36458952309
+    cpf_cartao_bloqueado: 42133582088
+    senha: 159357
+    informacoes_servicos: Informações sobre serviços/produtos
+    pesquisar_humano: humano
+    pesquisar_contestar: Preciso contestar um valor
+    compra_nao_conhecida: Compra não reconhecida
+    pesquisar_pagar_pensao: O dia que vai pagar minha pensão
+    falar_com_atendente: Falar com atendente
+    app_apresentando_erro: O App está apresentando erros
+    agora_nao: Agora não
+    duda_nao_entendeu: A Duda não entendeu
+    veio_cartao_errado : Veio o cartão errado
+    pesquisar_assalto: Assalto
+    pesquisa_ajuda_sobre_pix : Preciso de ajuda sobre o pix
+    falar_com_bmg: Falar com o Bmg
+    pesquisar_como_cancelar : Como cancelar a minha conta
+    quero_falar_alguem : Quero falar com alguém
+    pesquisar_ativar_token : Ativar Token
+    pesquisar_contatos : Contatos
+    pesquisar_Opção_de_senhas: Opção de senhas
+    pesquisar_segunda_via: Solicitar segunda via de cartão Bmg Card
+    pesquisar_nao_quero_cartao : Não quero cartão
+    pesquisar_cartao_adicional: Cartão adicional
+    pedir_cartao_adicional: Pedir cartão adicional 
+    mensagem:
+      despedida_duda: Tudo bem! Se precisar, é só chamar!
+
+  agendamentos:
+    cpf: 994.872.124-18
+    senha: 159357
+    pesquisar: Ver agendamentos
+    mensagem:
+      sem_agendamentos: Não existem agendamentos nesta conta para os próximos 7 dias.
+      menu_opcoes: Veja as opções que eu tenho para você 
+
+  alterar_renda:
+    cpf: 635.999.862-90
+    senha: 159357
+    pesquisa: Alterar Renda
+    mensagem:
+      FAQ: Quer atualizar a informação sobre renda no seu cadastro? Eu te mostro!
+      despedida_duda: Tudo bem! Se precisar, é só chamar!
+      menu_inicial_duda: bom te ver por aqui.
+
+  aposentadoria:
+    cpf: 662.437.795-05
+    senha: 159357
+    pesquisar: Aposentadoria
+    url: https://www.bancobmg.com.br/emprestimo/portabilidade.htm
+    mensagem:
+      faq: Aposentados, pensionistas do INSS e servidores públicos podem receber seu benefício ou salário no Bmg e ter acesso a vantagens exclusivas
+
+  apple_pay:
+    cpf: 816.409.592-38
+    senha: 159357
+    pesquisar: Apple Pay
+    mensagem:
+      faq: Para pagar suas compras utilizando seu iPhone ou seu Apple Watch, é só cadastrar seu cartão Bmg no app da Apple Pay
+
+  assinatura_eletronica:
+    cpf: 816.409.592-38
+    senha: 159357
+    pesquisar: Assinatura eletrônica
+    saber_mais_seguranca: Saber mais sobre segurança Bmg
+    url: https://www.bancobmg.com.br/seguranca/controles/
+    mensagem:
+      faq: Assinatura eletrônica é uma forma segura e confiável de assinar documentos digitais, sem precisar de uma assinatura física.
+
+  banco_central:
+    cpf: 994.872.124-18
+    senha: 159357
+    pesquisar: Banco Central
+    pesquiser_papel_do_banco_central: Papel do Banco Central
+    mensagem:
+      faq: O Banco Central é o responsável por manter o valor do nosso dinheiro, e para fazer isso ele define a “taxa Selic” a cada 45 dias.
+      faq_papel_banco_central: O Banco Central é a autoridade responsável pela moeda no país. Ele tem a função de manter o poder de compra do dinheiro, evitando que os preços subam muito. Isso é chamado de “combater a inflação”.&#10;&#10;O Banco Central também regula a quantidade de dinheiro e crédito que existe na economia. Isso é importante, porque quando há muito dinheiro em circulação, os preços tendem a subir e, quando há pouco dinheiro, as coisas ficam mais difíceis de comprar. 
+
+  CDI:
+    cpf: 486.384.491-35
+    senha: 159357 
+    pesquisar: CDI
+    mensagem:
+      faq: O CDI (Certificado de Depósito Interbancário) é um tipo de investimento que os bancos usam para ter certeza de que terão dinheiro suficiente para funcionar bem.&#10;&#10;A taxa de juros que eles usam nesses investimentos é chamada de DI.
+
+  central_relacionamento:
+    cpf: 286.689.559-26
+    senha: 159357
+    pesquisar_central_relacionamento : Central de relacionamento
+    mensagem:
+      faq: Para falar com o Banco Bmg entre em contato com a nossa Central de Relacionamento
+    
+  cesta_servicos:
+    cpf: 286.689.559-26
+    senha: 159357
+    pesquisar_cesta_serviços : Cesta de serviços
+    mensagem:
+      faq: Para melhores informações, acesse sua “Cesta de Serviços” disponível no App ou Internet Banking.
+
+  contra_cheque:
+    cpf: 159.104.766-88
+    cpf2: 240.058.155-02
+    senha: 159357
+    pesquisa: Contra-cheque
+    mensagem:
+      faq: As informações sobre os valores recebidos ficam disponíveis para consulta na opção de extrato
+      faq_ajuda: Vou te ajudar agora mesmo
+
+  decimo_terceiro:
+    cpf: 833.047.448-86
+    senha: 159357
+    pesquisa: Décimo terceiro
+    mensagem:
+      faq: O Bmg não possui opções de financiamento.
+
+  dicas_seguranca:
+    cpf: 878.051.869-95
+    senha: 159357
+    pesquisar: dicas de segurança
+    mensagem:
+      mensagem_faq: Preserve em sigilo seus dados pessoais, especialmente o número de seu benefício ou matrícula funcional, mesmo que para amigos e parentes.
+
+  falar_com_sac:
+    cpf: 709.906.308-11
+    senha: 159357
+    pesquisar: Falar com o SAC
+    falar_com_atendente: Falar com atendente
+    mensagem: 
+      faq: O SAC - Serviço de Atendimento ao Consumidor é um canal telefônico gratuito para solucionar os problemas na relação de consumo, por meio de recebimento de reclamações, fornecimento de informações públicas e gerais e pedidos de cancelamento de produtos e serviços.
+
+  FGC:
+    cpf: 486.384.491-35
+    cpf2: 267.938.255-26
+    senha: 159357 
+    pesquisar: FGC
+    pesquisar_GTP: Garantia Título Privado
+    mensagem:
+      faq: O FGC (Fundo Garantidor de Créditos) funciona como um seguro para investidores caso a instituição financeira (Banco ou corretora) quebre. O valor máximo de cobertura é de 250 mil reais por CPF/CNPJ por instituição.
+      faqGTP: O FGC (Fundo Garantidor de Créditos) cobre as aplicações em conta corrente, poupança, CDB, RDB, LCA, LCI e LC de cada investidor. Mas, o seguro só cobre até 250 mil reais por pessoa ou empresa por banco
+
+  selic:
+    cpf: 486.384.491-35
+    senha: 159357 
+    pesquisar: selic
+    mensagem:
+      faq: A Selic é uma taxa de juros muito importante na economia, definida a cada 45 dias pelo Banco Central.&#10;&#10;Ela é usada para controlar a inflação e a quantidade de dinheiro em circulação.&#10;&#10;A Selic influencia muitas outras taxas de juros no país, como as de empréstimos, financiamentos e investimentos."
+
+  saldo_meus_investimentos:
+    cpf: 047.779.293-61
+    senha: 159357
+    pesquisa: Saldos dos meus investimentos
+    mensagem:
+      faq: Seu saldo alocado em investimentos
+ 
+  bolsa:
+    cpf: 486.384.491-35
+    senha: 159357 
+    pesquisar: Bolsa
+    ver_meus_investimentos: Ver investimentos
+    tela_investimentos: Investimentos em destaque
+    mensagem:
+      faq: O Bmg não opera com bolsa de valores.
+
+  liquidez_diaria:
+    cpf: 486.384.491-35
+    senha: 159357 
+    pesquisar: Liquidez diária
+    mensagem:
+      faq_liquidez_diaria: Investimentos com liquidez diária são aqueles em que você pode retirar seu dinheiro a qualquer momento.&#10;&#10;Eles são recomendados para quem quer ter uma reserva financeira de emergêcia, pois permite que você acesse o dinheiro rapidamente, sem ter que pagar taxas adicionais.&#10;&#10;Aqui no Bmg temos o CDB Super Poup, que possui liquidez diária. Esse investimento pode ser resgatado em dias úteis das 08:00 às 18:00 pelo app ou site.
+
+  cdb:
+    cpf1: 177.027.541-09
+    cpf2: 635.999.862-90
+    cpf3: 052.995.961-54
+    cpf4: 643.483.116-17
+    cpf5: 376.973.235-91
+    cpf6: 196.544.967-04
+    senha: 159357
+    pesquisar_super_poup: super poup
+    pesquisar_CDB_Pos_e_Pre: CDB Pós e Pré
+    mensagem:
+      faq_super_poup: O CDB Super Poup é um investimento seguro e parecido com a Poupança, mas com rendimento histórico mais alto.
+      despedida_duda: Tudo bem! Se precisar, é só chamar!
+      investimentos_em_destaque: Investimentos em destaque
+      faq_CDB_Pos_e_Pre: O CDB, certificado de depósito bancário, é um título em que o cliente empresta o valor ao banco e recebe juros no período aplicado.
+
+  Garantia_invest_CDB:
+    cpf: 619.957.256-41
+    senha: 159357
+    pesquisa: Garantia invest CDB 
+    mensagem:
+      faq: Investir em CDB é seguro porque o FGC garante seu dinheiro caso a instituição financeira (banco ou corretoras) não possa pagar. Mas, o seguro só cobre até 250 mil reais por pessoa ou empresa por banco.
+
+  cartao_futebol_feminino:
+    cpf: 376.973.235-91
+    senha: 159357
+    pesquisa: Cartão do Futebol Feminino
+    url: https://www.bancobmg.com.br/futebol-feminino/parcerias/
+    url2: https://www.bancobmg.com.br/futebol-feminino/sobre-o-futebol-feminino/historia/
+    url3: https://www.bancobmg.com.br/futebol-feminino/index.htm
+    mensagem:
+      faq: Agora, você também pode se juntar a um movimento especial que apoia as mulheres na construção de um futuro brilhante no futebol feminino!
+
+  endereco_fisico_atendimento:
+    cpf: 81640959238
+    senha: 159357
+    pesquisar: Atendimento presencial
+    buscar_agencia_ou_loja: Buscar por agência ou loja
+    url: bancobmg.com.br, segura
+    mensagem:
+      faq: Precisa de atendimento presencial?
+ 
+  pagamento_aproximacao:
+    cpf: 358.767.364-06
+    sem_cartao: 168.713.596-72
+    senha: 159357
+    pesquisa: Pagamento por aproximação
+    mensagem:
+      faq: Você sabia que todos os cartões Bmg vem com a opção de compras por aproximação?
+      faq_sem_cartao: Infelizmente essa funcionalidade não está disponível para o seu cartão
+
+  auxilio:
+    cpf1: 768.677.261-60
+    cpf2: 110.357.448-56 
+    cpf3: 477.535.763-80
+    cpf4: 462.351.555-90
+    cpf5: 089.028.458-00
+    cpf6: 619.957.256-41
+    cpf7: 054.285.226-82
+    cpf8: 800.666.473-04
+    cpf9: 389.600.354-24
+    senha: 159357
+    pesquisa_auxilio_duda: Auxilios
+    mensagem:
+      faq:  dá só uma olhada no que eu consegui achar sobre o Auxilio Emergencial
+      faq2: Vou te explicar agora mesmo o que é o Auxilio Brasil
+      faq_hint: Veja abaixo alguns critérios usados para solicitar/ter direito ao auxílio emergencial
+      faq_hint2: Veja abaixo alguns objetivos do programa Auxilio Brasil
+      url:  https://www.caixa.gov.br/Paginas/home-caixa.aspx?
+      url2: https://www.gov.br/mds/pt-br/pt-br/servicos/auxilio-emergencial
+
+  transferencia:
+    cpf1: 147.771.634-31 
+    cpf2: 576.780.050-24
+    cpf3: 438.240.758-30
+    cpf4: 956.784.682-00
+    senha: 159357
+    pesquisar_transferencia: Transferência
+    mensagem:
+      tela_transferencia: Transferências
+      duda_despedida: Tudo bem! Se precisar, é só chamar!
+      tela_pix_contatos: Sua lista de contatos Pix
+
+  biometria:
+    cpf: 036.511.724-22
+    cpf_tela_biometria: 665.771.743-18
+    senha: 159357
+    pesquisar: Biometria
+    tela_biometria: Acesse sua conta com mais comodidade.
+    voltar_ao_menu_principal: Voltar ao menu principal
+    menu_inicial_duda: Limite do cartão
+    mensagem:
+      finalizacao_duda: Tudo bem! Se precisar, é só chamar!
+      faq:  A biometria é uma ferramenta de segurança que usa características físicas, como rosto, voz e impressão digital para prevenir fraudes em transações, acessos e ao obter produtos ou serviços.
+
+  cartoes:
+    cpf: 884.791.946-00
+    cpf_ct19: 502.574.939-56
+    cpf_ct20: 648.583.468-03
+    cpf_ct21: 728.495.808-13
+    cpf_ct22: 114.744.250-97
+    cpf_ct23: "080.190.697-04"
+    cpf_ct24: 683.510.445-71
+    cpf_ct25: 685.922.256-55
+    cpf_cartao_ativo: 114.744.250-97
+    cpf_sem_cartao: 054.285.226-82
+    cpf_sem_cartao_adicional: 575.779.961-73
+    cpf_cartao_virtual: 683.510.445-71
+    cpf_cartao_bloqueado_senha: 122.695.289-56
+    cpf_cartao_bloqueado: 560.999.642-23
+    cpf_cartao_bloqueado_senha2: 560.999.642-23
+    senha: 159357
+    pesquisar_cartao: cartao
+    pesquisar_melhor_dia_compra: Melhor dia de compra dos cartões
+    pedir_cartao_adicional: Pedir cartão adicional
+    pesquisar_cartao_virtual: Cartão virtual
+    menu_de_cartoes: Menu de cartões
+    cartao_adicional_nao_chegou: Cartão adicional não chegou
+    tela_cartao_virtual: Cartão Virtual
+    quero_solicitar: Quero solicitar
+    ir_para_home_cartoes: Ir para home de cartões
+    informacoes_cartao: Informações do cartão
+    tela_debloqueio: Cartão bloqueado
+    url: bancobmg.com.br, segura
+    url_cartao_sem_anuidade: bancobmg.com.br/conta-digital/cartao-sem-anuidade.htm
+    mensagem:
+      faq_cartao_virtual: O cartão virtual Bmg é ótimo para comprar em lojas online, em lojas no Brasil e em outros países.
+      faq_cartao_temporariamente_bloqueado: No momento seu cartão está temporariamente bloqueado.
+      sem_cartao: Não encontrei cartões vinculados à sua conta
+      mensagem_cartao_indisponivel: Poxa, infelizmente o cartão adicional não está disponível para o seu cartão.
+      mensagem_faq: Não se preocupe! Iremos te encaminhar para um de nossos especialistas para te ajudar com esta solicitação
+      nao_solicitou_cartao_ainda: Você não solicitou cartão adicional ainda
+      tela_menu_cliente_sem_cartao: Agora só falta o seu cartão
+      cliente_sem_cartao:  vi que você não possui um cartão de crédito ativo.
+      informacoes_cartao_faq: o número do cartão sempre tem 16 dígitos, que estão separados de quatro em quatro.
+      informacoes_cartao_hint1: Nunca informe o Código de Segurança do cartão
+      informacoes_cartao_hint2: Tome cuidado em estabelecimentos
+      informacoes_cartao_hint3: Não compre em sites que não são seguros
+      informacoes_cartao_hint4: Desconfie de links, e-mails e mensagens
+      mais_informacoes: O que você gostaria de saber sobre o seu cartão?
+      cartao_bloqueado: Vi que seu cartão foi bloqueado por motivo de segurança
+      bloq_roubo: Cartão bloqueado por roubo
+      url_whatsapp: api.whatsapp.com/send?1=pt_BR&phone=551140027007&text=%20Oi%20Duda%2C%20vim%20do%20site%20e%20tenho%20uma%20dúvida%2E
+      url_institucional: https://www.bancobmg.com.br/conta-digital/cartao-sem-anuidade.htm
+      faq_saber_sobre_conta: o que você gostaria de fazer em relação a fatura do seu cartão?
+  COE:
+    cpf: 376.973.235-91
+    senha: 159357
+    pesquisa: COE
+    mensagem:
+      faq: O Bmg não realiza operações de COE.
+
+  consultar_saldo:
+    cpf: 41739208226
+    senha: 159357
+    pesquisar: Consultar saldo
+    mensagem:
+      saldo_conta_corrente: Seu saldo em conta corrente atual é
+
+  conta_digital:
+    cpf_ct01: 486.384.491-35
+    cpf_ct02: 118.966.999-44
+    senha: 159357
+    pesquisa: Conta digital
+    resumo_conta: Veja o resumo que preparei para você
+    mensagem:
+      faq: Muito mais que gratuita, só aqui no Bmg a sua conta digital vem com vantagens que ajudam você a ter dinheiro na conta.
+
+  conta_especialista:
+    cpf: 556.482.968-94
+    senha: 159357
+    pesquisa: Conta especialista
+    hint: Acessar o Conta Especialista
+    url: bancobmg.com.br
+    mensagem:
+      faq: Aqui no Bmg, estamos sempre preocupados em popularizar soluções de crédito para os brasileiros além de aumentar o conhecimento de nossos clientes sobre o mercado financeiro.
+      duda_despedida: Tudo bem! Se precisar, é só chamar!
+      hint: Detalhes dos nossos produtos, conteúdo sobre educação financeira e suporte para dúvidas mais frequentes do mercado
+
+  conta_poupanca:
+    cpf: 828.800.261-72
+    cpf4: 378.254.755-18
+    senha: 159357
+    pesquisar: Conta poupança
+    mensagem:
+      vantagens_conta_digital: Muito mais que gratuita, só aqui no Bmg você tem a Conta Digital que vem com vantagens que te ajudam a guardar e ganhar dinheiro.
+      cashback_debito: Receba de volta até 0,30% do que gastou em até 7 dias corridos após a compra.
+      cashback_credito: Receba de volta até 0,80% do que gastou após o pagamento da fatura.
+      descricao_video: Até Gabriel, o Pensador já se surpreendeu
+    url:
+      saber_mais: bancobmg.com.br/conta-digital.htm
+
+  corinthians:
+    cpf: 958.219.455-34
+    senha: 159357
+    pesquisar: Corinthians
+    mensagem:
+      faq_corinthians: você pode acessar a sua loja de aplicativos e buscar por meu_Corinthians Bmg e navegar pelo app normalmente
+      menu opcoes: Veja as opções que eu tenho para você
+      despedida_duda: Tudo bem! Se precisar, é só chamar!
+      menu_inicial_duda: bom te ver por aqui.
+      avaliar: O que acha de avaliar nossa conversa? De acordo com sua experiência selecione a sua nota.
+
+  desconto:
+    cpf: 828.800.261-72
+    senha: 159357
+    pesquisar_desconto: desconto farmacia
+    url: bancobmg.com.br, segura
+
+  encerramento_conta:
+    cpf: 225.576.554-30
+    senha: 159357
+    pesquisar_encerramento_conta: Encerramento de conta
+    quero_cancelar_mesmo_assim: Quero cancelar mesmo assim
+    tela_encerramento_conta: Cancelamento de conta
+    quero_falar_alguem: Quero falar com alguém
+    mensagem:
+      faq: Poxa, nossa conta Digital é a única que ajuda a ter sempre dinheiro na conta com vantagens e benefícios exclusivos
+      faq_explicacao: No momento só é possível efetuar o cancelamento da conta pelo menu do aplicativo.
+ 
+  fatura:
+    cpf: 114.744.250-97
+    cpf_cartao_ativo: 114.744.250-97
+    cpf_sem_cartao: 712.481.054-00
+    senha: 159357
+    pesquisar_fatura: fatura
+    pagar_fatura: Pagar fatura
+    liberacao_limite_credito: Liberação do limite de crédito
+    ver_meus_cartoes : Ver meus cartões
+    antecipar_pagamento_fatura: Antecipar pagamento da fatura
+    alterar_dia_vencimento: Alterar dia do vencimento
+    mensagem:
+      tela_cartões: Agora só falta o seu cartão
+      faq_fatura: sua fatura só fica disponível para pagamento depois do dia de fechamento.
+      faq_limite_indisponivel: O limite do seu cartão é liberado após 3 dias úteis do pagamento da fatura.
+      faq_sem_cartao: identifiquei que você não possui um cartão de crédito ativo
+      faq_antecipar_pagamento_fatura: atualmente não é possível realizar o pagamento antecipado da sua fatura. Você pode realizar o pagamento mínimo ou total após o fechamento da fatura do seu cartão.
+
+  google_play:
+    cpf: 816.409.592-38
+    senha: 159357
+    pesquisar: Google Pay
+    mensagem: 
+      faq: Para pagar suas compras utilizando seu smartphone é só cadastrar seu cartão Bmg no app Carteira do Google Pay.
+ 
+  IGPM:
+    cpf: 652.515.674-21
+    senha: 159357
+    pesquisa: IGPM
+    mensagem:
+      FAQ: O IGP-M (Índice Geral de Preços Mercado) é usado para ajustar o valor do aluguel
+
+  indexacao:
+    cpf: 21806957990
+    senha: 159357
+    pesquisar: Indexacao
+    mensagem:
+      faq: Indexação é uma maneira de calcular o quanto dinheiro você ganha em investimentos ou paga por algo.
+
+  imposto_de_renda:
+    cpf: 036.511.724-22
+    cpf2: 332.604.533-69
+    senha: 159357
+    pesquisar: Imposto de renda
+    cpf_tabelas: 33260453369
+    url: www.gov.br, segura
+    url_meu_imposto_renda: gov.br/receitafederal/pt-br/assuntos/meu-imposto-de-renda
+    tabelas: Tabelas do imposto de renda
+    minha_conta: Minha conta corrente
+    mensagem:
+      sem_imposto: Não encontrei demonstrativos das suas contas referente ao ano anterior
+      menu opcoes: Veja as opções que eu tenho para você
+      impressao_cancelada: Impressão do informe de rendimentos cancelada com sucesso.
+      emitir_demonstrativo: Qual demonstrativo você deseja emitir?
+      saldo_anual: Só clicar no botão abaixo e ver o saldo anual da sua conta corrente Bmg
+
+  inflacao:
+    cpf: 619.957.256-41
+    senha: 159357
+    pesquisa: Inflação
+    url: ibge.gov.br
+    mensagem:
+      faq: Inflação é quando o preço das coisas que compramos ficam mais caros.
+
+  investir:
+    cpf: 463.218.753-41
+    cpf_sem_servico: 709.906.308-11
+    senha: 159357
+    pesquisar: Investimentos
+    mensagem:
+      faq: aqui no Bmg você investe sempre com segurança e rendimento
+      hint: Motivos não faltam pra investir aqui no Bmg
+      especialista: Nossos consultores estão prontos para conversar sobre os seus objetivos e fazer recomendações de acordo com o seu perfil.
+      transbordo: Agora irei te direcionar para o nosso chat via WhatsApp!
+      servico_indisponivel: Desculpe, no momento este serviço não está disponível para você
+
+  IPCA:
+    cpf: 43824075830
+    senha: 159357
+    pesquisa: IPCA
+    mensagem:
+      FAQ: O IPCA é uma sigla que significa 'Índice Nacional de Preços ao Consumidor Amplo'
+
+  LCI_LCA:
+    cpf: 376.973.235-91
+    senha: 159357
+    pesquisa: LCI
+    falar_com_consultor: Falar com consultor
+    mensagem:
+      faq: LCI e LCA são produtos de investimento em que as instituições financeiras emprestam dinheiro para o setor imobiliário ou agrícola.
+      url: api.whatsapp.com
+
+  LGPD:
+    cpf: 144.518.627-60
+    senha: 159357
+    pesquisa: LGPD
+    botao_quero: Quero saber mais
+    url: bancobmg.com.br, segura
+    mensagem:
+      faq_lgpd: vou te explicar agora mesmo. 
+      duda_despedida: Tudo bem! Se precisar, é só chamar!
+      FAQ: O Banco Bmg sempre foi comprometido com a segurança de seus dados pessoais, tendo em vista que, mesmo antes da LGPD entrar em vigor, diversas outras leis e regulações já se aplicavam às suas atividades bancárias.
+
+  loja_virtual:
+    cpf: 976.380.318-73
+    senha: 159357
+    pesquisar_loja_virtual: Loja virtual
+    botao_loja: Ir para loja virtual
+    saiba_mais: Saiba mais
+    url: bancobmg.com.br, segura
+    mensagem:
+      faq: As formas de pagamentos aceitas são
+      faq_inicial: Na Loja Virtual Bmg, você pode comprar TVs, computadores, smartphones, produtos de beleza, saúde e muito mais
+
+  lojas_help:
+    cpf: 376.973.235-91
+    senha: 159357
+    pesquisa: Lojas help
+    buscar_loja: Buscar uma loja help!
+    ir_pro_site: Ir pro site help!
+    conhecer: Conhecer os empréstimos
+    url: help.com.br, segura
+    mensagem:
+      faq: Empréstimo rápido quando você precisa, é na help!
+      faq_hint: A help! é uma empresa do Banco Bmg, uma instituição sólida com mais de 90 anos aprendendo a ser especialista nas suas necessidades de crédito
+
+  maquininha_bmg_granito:
+    cpf: 816.409.592-38
+    senha: 159357
+    pesquisar: Bmg Granito
+    saber_mais: Saber mais
+    url: granitopagamentos.com.br, segura
+    tela_whatsapp: Página principal do WhatsApp
+    mensagem:
+      faq: Granito é mais uma solução do Bmg pra você!
+      url: api.whatsapp.com, segura
+ 
+  mastercard_surpreenda:
+    cpf: 071.358.366-50
+    cpf_sem_cartao : 712.481.054-00
+    senha: 159357
+    pesquisa: Mastercard surpreenda
+    saber_mais_sobre_cartao: Saber mais sobre o cartão
+    url: surpreenda.naotempreco.com.br, segura
+    tela_cartões : Agora só falta o seu cartão
+    mensagem:
+      faq: O MasterCard® Surpreenda é um programa de benefícios da Mastercar
+      faq_sem_cartao: Vi que você não possui um cartão ativo para aproveitar as vantagens do MasterCard® Surpreenda. Mas não se preocupe!
+ 
+  melhor_dia_compras_cartoes:
+    cpf: 071.358.366-50
+    cpf_sem_cartao: 712.481.054-00
+    senha: 159357
+    pesquisar: Melhor dia de compra dos cartões
+    mensagem:
+      faq: Dá só uma olhada nos melhores dias para você realizar suas compras
+      faq_sem_cartao: Não encontrei cartões vinculados à sua conta.
+ 
+  meus_boletos_dda:
+    cpf: 47753576380
+    senha: 159357
+    pesquisar: DDA
+    cadastrar_meus_boletos: Cadastrar meus boletos - DDA
+    tela_boleto_dda: Boletos - DDA
+    mensagem:
+      faq: Os Meus boletos - DDA é uma forma muito útil e fácil de fazer com que suas contas sejam pagas automaticamente.
+
+  ouvidoria:
+    cpf: 417.392.082-26
+    senha: 159357
+    pesquisar: Ouvidoria
+    mensagem:
+      faq: Você pode entrar em contato com a Ouvidoria através do telefone 0800 723 2044. Disponível de segunda a sexta, das 9h às 18h.
+
+  pagamento_loterica:
+    cpf: 054.285.226-82 
+    senha: 159357
+    pesquisa: Pagamento lotérica
+    url: caixa.gov.br, segura
+    mensagem:
+      faq: Por lá são aceitos pagamentos em dinheiro, cartões ou mesmo por Pix, de acordo com o que cada serviço permite utilizar
+      faq_hint: Uma casa lotérica ou unidade lotérica é um local que presta diversos serviços financeiros, comercializa loterias, como a Mega-Sena, a Loteria Federal e muitas outras
+      pesquisa_satisfacao: O que acha de avaliar nossa conversa? De acordo com sua experiência selecione a sua nota
+
+  pagar_conta:
+    cpf: 036.511.724-22
+    senha: 159357
+    pesquisar: Pagar conta
+    mensagem:
+      pagamento_cancelado: Pagamento cancelado com sucesso
+      leitor_barras: Leitor de código de barras
+
+  perfil_investidor:
+    cpf: 486.384.491-35
+    senha: 159357 
+    pesquisar: Perfil de Investidor
+    mensagem:    
+      faq_perfil_de_investidor: Antes de escolher onde investir o dinheiro, é importante saber qual é seu perfil de investidor.
+
+  PIS:
+    cpf: 08902845800
+    senha: 159357
+    pesquisa: PIS
+    mensagem:
+      FAQ: O PIS é um programa que garante benefícios aos trabalhadores da iniciativa privada, ao mesmo tempo que ajuda a desenvolver as empresas
+
+  prefixado:
+    cpf: 828.800.261-72
+    senha: 159357
+    pesquisar: Títulos prefixados
+    mensagem: Quando você investe em uma aplicação com taxas de juros pré-fixadas
+
+  procon:
+    cpf: 619.957.256-41
+    senha: 159357
+    pesquisa: Procon
+    atendimento: Atendimento por WhatsApp
+    url: api.whatsapp.com
+    mensagem:
+      faq: Precisa de ajuda para ser atendido?
+
+  promocao_sextou_times:
+    cpf: 376.973.235-91
+    senha: 159357
+    pesquisa: Promoção sextou times
+    url: bancobmg.com.br, segura
+    mensagem:
+      faq_sextou: a promoção Sextou por quase 6 meses entregou mais de R$ 100 mil reais em prêmios
+      faq_hint: A sua conta Positiva Bmg tem muitos benefícios
+
+  recarga:
+    cpf: 528-664-441-40
+    cpf_faq: 147.771.634-31
+    senha: 159357
+    pesquisar_recarga_celular: recarga de celular
+    botao_quero_fazer_uma_recarga:  Quero fazer uma recarga
+    mensagem:
+      tela_walkthrough_recarga: Recarga de celular
+      faq: Você pode recarregar o seu celular usando apenas o app Bmg.
+
+  recuperar_senha:
+    cpf: 477.535.763-80
+    cpf_cartao_valido: 417.392.082-26
+    cpf_sem_cartao: 712.481.054-00
+    senha: 159357
+    pesquisar: Recuperar senha
+    agora_nao: Agora não
+    mensagem:
+      faq: A senha do cartão de débito e crédito são as mesmas de 4 dígitos.
+      hint: 4 números é a senha do seu cartão Bmg
+      alterar_senha_cartao: você não possui nenhum cartão
+      despedida_duda: Tudo bem! Se precisar, é só chamar!
+      transbordo: Agora irei te direcionar para o nosso chat via WhatsApp!
+      duda_despedida: Tudo bem! Se precisar, é só chamar!
+
+  registrato:
+    cpf: 619.957.256-41
+    senha: 159357
+    pesquisa: Registrato
+    url: bcb.gov.br
+    url_primeiro_acesso: bcb.gov.br, segura
+    mensagem:
+      FAQ:  O Registrato é um sistema do Banco Central que guarda informações importantes sobre suas transações financeiras.
+
+  renegociacao:
+    cpf: 159.104.766-88
+    senha: 159357
+    pesquisa: Renegociação de dívidas
+    url: negocie.bancobmg.com.br
+    mensagem:
+      faq: Queremos ajudar você a encontrar uma solução que caiba no seu bolso
+
+  respeita_as_minas:
+    cpf: 134.967.423-05
+    senha: 159357
+    pesquisa: Respeita as minas
+    url: shoptimao.com.br
+    mensagem:
+      faq: exiba sua luta e sua torcida pelas mulheres com a Camiseta Feminina do Corinthians Respeita as Minas
+
+  seguros:
+    cpf: 683.510.445-71
+    senha: 159357
+    pesquisar_seguros: seguros
+    url_seguros: bancobmg.com.br, segura
+    mensagem:
+      faq_seguro_prestamista: O Seguro Prestamista é um tipo de seguro que protege você e seu empréstimo em situações inesperadas.
+
+  tag_pedagio:
+    cpf: 520.644.081-77
+    cpf_poupa: 350.229.444-56
+    senha: 159357
+    pesquisa: Pedágio
+    poupa_pra_mim: Ativar Poupa pra Mim
+    mensagem:
+      faq: O banco Bmg não possui o produto de TAG para Pedágio
+      poupa: Quer guardar dinheiro mas não sabe como começar?
+
+  suporte_tecnico:
+    cpf: 630.628.826-03
+    senha: 159357
+    pesquisar: Suporte técnico
+    mensagem:
+      suporte: não era a experiência que eu queria que você tivesse
+      problemas_pix: se sua transferência Pix não caiu, o primeiro passo é conferir se o dinheiro não retornou para a conta de origem
+      problemas_app: se está enfrentando instabilidades e não está conseguindo acessar seus produtos e serviços, tenho algumas dicas pra você
+      falar_bmg: Tenho alguns telefones de contato do BMG. Selecione abaixo com qual deseja falar
+      reclamacoes: Você pode entrar em contato com a Ouvidoria através do telefone
+      transbordo: Agora irei te direcionar para o nosso chat via WhatsApp
+      atendimento_presencial: É só buscar por uma de nossas agências ou lojas de crédito mais próximas de você
+    url:  bancobmg.com.br, segura
+
+  transacao_negada:
+    cpf: 46235155590
+    senha: 159357
+    pesquisa: Transação negada
+    cancelar: Cancelar
+    mensagem:
+      FAQ:  Para falar sobre sua transação negada/não autorizada, você precisa conversar com um dos meus colegas especialistas na Central de Atendimento, é só clicar no botão abaixo
+      duda_despedida: Tudo bem! Se precisar, é só chamar!
+      whatsapp: Agora irei te direcionar para o nosso chat via WhatsApp!
+ 
+  tarifas:
+    cpf: 878.051.869-95
+    senha: 159357
+    pesquisar: Tarifas
+    mensagem:
+      faq_tarifa_cartao: Anuidade? Taxa? Tarifa? Não se preocupe com isso!!!
+      faq_tarifa_conta: A Conta Digital Bmg não possui tarifas.
+      faq_transacoes_bancarias: Bridgette, a Conta Digital é completa sem taxas ou tarifas, com produtos e serviços que te ajudam a ganhar e guardar dinheiro
+      faq_hint_transacoes_bancarias: As TEDs são gratuitas e ilimitadas, sem limite de transações, até mesmo para outros bancos.
+      duvidas_frequentes: Abaixo estão as dúvidas frequentes de nosso clientes
+
+  ativar_token:
+    cpf_ct1: 828.800.261-72
+    cpf_ct2: 135.472.931-54
+    senha: 159357
+    pesquisar: Ativar Token
+    mensagem: é uma chave eletrônica necessária para realizar qualquer transação digital.
+    faq_transbordo: Agora irei te direcionar para o nosso chat via WhatsApp
+
+  ver_opcoes:
+    cpf_ct1: 556.482.968-94
+    cpf_ct2: 074.953.505-98
+    cpf_com_limite: 168.713.596-72
+    cpf_investidor: 153.557.590-50
+    cpf_invest: 946.728.755-20
+    senha: 159357
+    pesquisar: Ver opções  
+    mensagem:
+      fatura_cartao: o que você gostaria de fazer em relação a fatura do seu cartão?
+      limite_cartoes: O que você gostaria de saber sobre o limite do seu cartão
+      melhor_dia_compra: Dá só uma olhada nos melhores dias para você realizar suas compras
+      fazer_transferencia: escolha uma opção de transferência abaixo
+      saldo_investimentos: Seu saldo alocado em investimentos é
+      conta_corrente: quais lançamentos no extrato deseja consultar?
+      consultar_saldo: Seu saldo em conta corrente atual é
+      extrato_cartao: Não existem transações na fatura em aberto atualmente.
+      faq_investimentos: Desculpe, no momento este serviço não está disponível para você
+
+  menu_inicial:
+    cpf_ct01: 895.032.047-98
+    cpf_ct02: 961.787.086-02
+    cpf_ct03: 800.013.646-50
+    cpf_ct06: 575.726.835-25
+    cpf_ct07: 800.013.646-50
+    cpf_ct08: 603.427.866-01
+    cpf_ct09: 840.381.108-00
+    cpf_ct10: 075.517.572-79
+    cpf_ct11: 500.811.700-92
+    cpf_ct12: 259.381.580-95
+    cpf_ct13: 895.032.047-98
+    cpf_ct14: 552.892.391-38
+    cpf_investir: 629.283.655-08
+    cpf_sem_cartao: 221.606.780-66
+    senha: 159357
+    pesquisa: Menu inicial
+    mensagem:
+      faq: Digite o código ou clique no botão abaixo para ler o código de barras
+      faq_minha_conta: Vou te ajudar agora mesmo
+      faq_transferir: escolha uma opção de transferência abaixo
+      faq_resumo_conta: Veja o resumo que preparei para você
+      faq_limite_cartao: O que você gostaria de saber sobre o limite do seu cartão?
+      faq_cartao: O que você gostaria de saber sobre o seu cartão?
+      faq_fatura: o que você gostaria de fazer em relação a fatura do seu cartão?
+      faq_investir: você investe sempre com segurança e rendimento
+      faq_cobranca_indevida: Se você notar uma compra não reconhecida ou cobrança indevida em seu cartão, entre em contato com nossa equipe de atendimento pelo WhatsApp que iremos te ajudar.
+      faq_saber_sobre_conta: O que você gostaria de saber sobre a sua conta?
+      faq_informacoes_pix: você sabe né, o Pix é fácil, rápido, seguro e gratuito como a nossa Conta Digital
+      faq_escolha_opcao: Escolha abaixo uma opção
+      faq_valor_deposito: Qual o valor do boleto para depósito?
+
+  limites_cartoes:
+    cpf_ct01: 263.248.793-56
+    cpf_ct02: 643.483.116-17
+    cpf_ct03: 376.973.235-91
+    cpf_ct04: 196.544.967-04
+    cpf_ct05: 939.323.486-80
+    cpf_ct06: 860.233.444-37
+    cpf_ct07: 913.622.037-00
+    cpf_ct08: 204.677.463-97
+    cpf_ct09: 692.687.942-76
+    cpf_ct10: 844.196.431-96
+    cpf_ct11: 927.973.554-31
+    cpf_ct12: 715.132.491-00
+    cpf_ct13: 343.777.810-22
+    cpf_ct14: 635.999.862-90
+    cpf_ct15: 341.519.930-45
+    cpf_ct16: 636.568.662-52
+    cpf_ct17: 581.229.988-95
+    cpf_ct18: 261.721.639-06
+    senha: 159357
+    pesquisar: Limites dos cartões
+    deposito_por_boleto: Depósito por boleto
+    escolha_outra_data: Escolha outra data
+    mensagem:
+      limites_da_conta: a sua Conta Positiva Bmg é completa sem taxa ou tarifas, com produtos e serviços que te ajudam a ganhar e guardar dinheiro
+      limites_da_conta_hint: São só vantagens e benefícios
+      tela_cesta_de_serviços: Cesta de Serviços
+      tela_ajuda: Ajuda
+      tela_limites_pix: Meus limites Pix
+      selecione_data: Selecione a data
+      fatura_sem_transacoes: Não existem transações na fatura em aberto atualmente
+      tipo_renda: Tipo de renda
+      sem_cartao_ativo: identifiquei que você não possui um cartão de crédito ativo
+      cancelar_consulta_extrato: Consulta de extrato de conta corrente cancelada com sucesso
+      extrato_pronto: seu extrato está pronto
+      limites_cartoes: O que você gostaria de saber sobre o limite do seu cartão?
+      sem_cartao_vinculado: Você não possui nenhum cartão vinculado a sua conta
+      deposito_cancelado: Depósito por boleto cancelado com sucesso.
+      sobre_saques: Você pode realizar quantos Saques quiser sem pagar nada em qualquer caixa eletrônico da rede.
+      vantagens_e_beneficios: São só vantagens e benefícios
+
+  emprestimos:
+    cpf:  245.566.716-20
+    cpf2: 231.447.874-69
+    cpf3: 229.453.094-24
+    cpf4: 375.188.525-00
+    cpf5: 731.360.217-03
+    cpf6: 742.373.403-92
+    cpf7: 416.658.662-92 
+    cpf8: 017.339.225-39
+    cpf9: 149.050.815-56
+    cpf10: 140.552.133-36
+    cpf11: 542.061.850-85
+    cpf12: 154.350.145-14
+    cpf13: 009.672.143-00
+    cpf14: 608.070.316-58
+    cpf15: 960.371.668-54
+    cpf16: 167.894.093-35
+    cpf17: 988.361.452-72
+    cpf18: 998.528.257-47
+    cpf19: 692.062.655-12
+    cpf20: 908.005.792-40
+    cpf21: 402.146.265-12
+    cpf22: 458.642.839-24
+    cpf23: 462.536.152-46
+    cpf24: 921.985.023-05
+    cpf25: 351.679.530-14
+    cpf26: 451.378.141-64
+    cpf27: 964.348.932-99
+    cpf28: 470.088.683-83
+    cpf29: 342.525.018-30
+    cpf30: 198.487.179-00
+    cpf31: 710.317.262-50
+    cpf32: 849.962.148-13
+    cpf33: 594.277.721-74
+    cpf34: 764.334.208-34
+    cpf35: 744.071.104-14
+    cpf36: 359.298.137-44
+    cpf37: 280.065.504-68
+    cpf38: 335.690.364-05
+    cpf42: 239.703.906-05 
+    cpf_ct43: 746.563.688-49
+    senha: 159357
+    pesquisar_emprestimos: Empréstimos
+    mensagem:
+      agora_nao: Agora não
+      faq_portabilidade_credito: a Portabilidade de Crédito é a possibilidade que
+      faq_emprestimos: tá precisando de dinheiro extra? Aqui no Bmg você pode, com as melhores opções de empréstimos do mercado!
+      faq_emprestimos_consignado: O empréstimo consignado Bmg é um empréstimo pra aposentados, pensionistas do INSS e servidores públicos, com taxas de juros mais baixas e desconto em folha de pagamento.
+      whatsapp: Agora irei te direcionar para o nosso chat via WhatsApp!
+      faq_emprestimo_garantia: É um tipo de empréstimo no qual você pode oferecer seu veículo, casa ou apartamento pra conseguir o crédito que precisa
+      faq_emprestimo_garantia_hint: Compare o total de juros ao ano de cada empréstimo
+      faq_emprestimo_pessoal: É o empréstimo pessoal oferecido pelo Bmg baseado no seu perfil de crédito
+      faq_consultar_contratos: Tem contrato com a gente? Acesse nosso site e acesse sua via em apenas 3 passos
+      faq_saque_aniversario: A Antecipação de Saque Aniversário é um tipo de empréstimo que não compromete seu orçamento mensal. Com ele, você pode antecipar até 10 parcelas anuais do seu FGTS
+      faq_saque_aniversario_hint: Como aderir ao saque aniversário e autorizar o Banco Bmg a consultar o saldo FGTS?
+      tela_antecipacao_saque_aniversario: Saque-Aniversário
+      home_pix: Sua lista de contatos Pix
+      duda_despedida: Tudo bem! Se precisar, é só chamar!
+      tela_emprestimo_pessoal: Empréstimo pessoal
+      faq_refinanciamento: Precisa de uma folga no orçamento?
+      faq_hint_refinanciamento: As taxas e juros reduzidos aqui no Bmg são as melhores do mercado
+      faq_beneficios: Olha só os benefícios que estão esperando por você
+    url:
+      simular_bem: bancobmg.com.br/emprestimo/com-garantia/selecione-a-garantia/
+      simulador_emprestimo_auto: https://www.bancobmg.com.br/emprestimo/com-garantia/selecione-a-garantia/
+      simulador_emprestimo_imovel: https://www.bancobmg.com.br/emprestimo/com-garantia/selecione-a-garantia/
+      emprestimo_com_garantia: bancobmg.com.br/emprestimo/com-garantia/
+      duvida_emprestimo_pessoal: bancobmg.com.br/atendimento/perguntas-frequentes/emprestimo-pessoal-novo.htm
+      consulta_emprestimo: bancobmg.com.br/consignado/consulta-de-contratos/etapas.htm#etapa-1-de-3
+      antecipacao_saque_aniversario: bancobmg.com.br/emprestimo/antecipacao-saque-aniversario-fgts/
+      url_lojas_help: help.com.br/buscar-loja.htm
+      refinanciamento_loja_help: help.com.br/buscar-loja.htm
+    cartao_consignado:  
+      botao: Cartão consignado
+      solicitar_bmg_card: Solicitar meu Bmg Card
+      tela_bmgCard: Bmg Card
+      saiba_mais: Saiba mais
+      pesquisar_cartao_beneficio: Cartão Beneficio
+      mensagem:
+        faq: O Bmg Card é um cartão exclusivo para aposentados, pensionistas do INSS e servidores públicos com taxas de juros muito mais baixas do que um cartão de crédito comum.
+        hint: Você pode utilizar seu cartão para realizar     
+        faq_emprestimo_vantagens: O empréstimo consignado Bmg é um empréstimo pra aposentados, pensionistas do INSS e servidores públicos, com taxas de juros mais baixas e desconto em folha de pagamento.
+      url:
+        saiba_mais_url: bancobmg.com.br/cartao/credito/consignado.htm 
+        perg_freq_url: bancobmg.com.br/atendimento/perguntas-frequentes/emprestimos.htm
+        mais_sobre_bmg_card_url: bancobmg.com.br/blog/cartao-de-credito-consignado/cartilha-cartao-de-credito-consignado-tudo-o-que-voce-precisa-saber-sobre-o-bmg-card/
+        pedir_cartao_beneficio: bancobmg.com.br/cartao/credito/consignado-beneficio
+        duvidas_frequentes: bancobmg.com.br/atendimento/perguntas-frequentes/cartao-de-credito-consignado-beneficio-bmg.htm
+    emprestimo_consignado:  
+      mensagem:
+        faq: O empréstimo consignado Bmg é um empréstimo pra aposentados, pensionistas do INSS e servidores públicos, com taxas de juros mais baixas e desconto em folha de pagamento.
+        hint : Precisa de uma folga no orçamento? Com o refinanciamento você quita os empréstimos anteriores e recebe mais dinheiro.
+      url:
+        conhecer_cartao_consig_url: bancobmg.com.br/cartao/credito/consignado.htm
+        saiba_mais_url: bancobmg.com.br/emprestimo/consignado.htm
+    financiamento:
+      pesquisar_financiamento:  Financiamento
+      mensagem:
+        faq: O Bmg não possui opções de financiamento. Mas, temos outras opções de empréstimo pra você
+    portabilidade:
+      mensagem:
+        hint: Traga seu empréstimo consignado pro Bmg.
+
+  bmg_chip:
+    cpf: 341.135.946-35
+    senha: 159357
+    pesquisar: BMG Chip
+    mensagem:
+      faq_chip: O Bmg Chip é um plano de celular pré-pago especial para clientes do Banco Bmg. Ele foi desenvolvido junto com a Surf Telecom e oferece várias vantagens
+    url:
+      planos: https://www.bancobmg.com.br/conta-digital/clube-de-vantagens/plano-bmg-chip/plano-pre-pago/
+      recarga: https://pagtel.com.br/BMGrecarga/recarga
+
+  compra_nao_reconhecida: 
+    cpf: 55154885473
+    senha: 159357
+    pesquisar: compra não reconhecida
+    compra_nao_reconhecida: Compra não reconhecida
+    transbordo: Agora irei te direcionar para o nosso chat via WhatsApp!
+    mensagem:
+      faq:  caso você não reconheça alguma compra ou transação e precise falar sobre estorno, contestação, indenização ou algum ressarcimento, clique no botão abaixo que eu te transfiro para um dos meus colegas na Central de atendimento para te ajudar 
+      faq_hint: Muitas vezes, consta no seu extrato um nome, outro nome ou até mesmo uma sigla que pode ser diferente do nome do estabelecimento/loja onde fez a compra. Então sempre confira no seu extrato.
+
+  deposito:
+    cpf1: 324.165.013-80
+    cpf2: 748.107.868-89
+    cpf3: 581.830.455-88 
+    cpf4: 785.866.958-31 
+    senha: 159357
+    pesquisa_deposito_duda: Gerar boleto depósito
+    mensagem:
+      codigo: Código de barras copiado com sucesso.
+  
+  saque:
+    cpf: 047.779.293-61
+    cpfct08: 426.982.548-07
+    cpf_cartao: 683.510.445-71
+    cpf_sem_cartao: 709.906.308-11
+    cpf_cartao_credito: 878.051.869-95
+    senha: 159357
+    pesquisa: Saque
+    saque_app: Saque pelo App
+    tela_saque: Saque pelo App
+    saque_caixa_eletronico: Saque em Caixa Eletrônico
+    tela_buscar_caixa_eletronico: Buscar caixa eletrônico
+    saque_cartao_credito: Saque no Cartão de Crédito
+    tela_saque_cartao_credito: Saque do cartão de crédito
+    pix_saque_pix_troco: Pix Saque Pix Troco
+    tela_pix_saque_troco: Um novo jeito de sacar dinheiro
+    mensagem:
+      faq: Para realizar um saque em caixa eletrônico é só ir em um dos caixas da rede Banco24horas, que está presente em todo território nacional. Nesses caixas você pode realizar o saque utilizando o cartão de débito e crédito ou através do Saque pelo App.
+      faq_cartao: Você pode fazer um saque a qualquer momento usando um dos caixas eletrônicos da rede Banco24Horas ou ter o valor disponível em sua conta solicitando o saque através do aplicativo.
+      faq_sem_cartao: Infelizmente, o Saque no Cartão de Crédito não está disponível para seu cartão
+
+  ver_comprovantes:
+    pesquisar: Ver comprovantes
+    senha: 159357
+    cpf1: "048.191.273-81"
+    cpf2: 191.243.463-65
+    cpf3: 619.449.817-05
+    cpf4: 756.620.483-12
+    cpf5: 920.576.327-68
+    cpf_com_comprovantes: 615.216.258-08
+    mensagem:
+      informe_periodo: Informe o período desejado do seus comprovantes
+      sem_comprovante: Você não possui comprovantes no período informado
+      busca_cancelada: Busca de comprovantes cancelada com sucesso
+      comprovantes_3dias: comprovantes dos últimos 3 dias
+      comprovantes_15dias: comprovantes dos últimos 15 dias
+      comprovantes_30dias: comprovantes dos últimos 30 dias
+
+duda_deslogada:
+  cartoes_bmg:
+    mensagem:
+      faq_cartao_digital: Com o Cartão Bmg Digital você tem tudo o que precisa
+      faq_cartao_multi: Cartão de crédito exclusivo para aposentados e pensionistas do INSS que recebem o benefício no Bmg
+      faq_cartao_mastercard: é o programa de benefícios da Mastercard
+      faq_cartao_bmg_card: É um cartão exclusivo para aposentados
+      faq_cartao_sem_saldo: Sem saldo na conta pra fazer um Pix?
+      faq_cashback: Usou o cartão, ganhou dinheiro de volta!
+      faq_conhecer_cartoes: Nossos cartões contam com os melhores benefícios do mercado!
+      faq_desconto_farmacia: Aqui no Bmg você tem desconto em compras presenciais nas redes Drogaria São Paulo e Drogarias Pacheco!
+      faq_vasco: Com o Vasco Bmg você tem tudo o que precisa
+      faq_galo: Com o Galo Bmg você tem tudo o que precisa
+      faq_vozao: Com o Vozão Bmg você tem tudo o que precisa
+      faq_barcelona: Com o Barcelona Bmg você tem tudo o que precisa
+      faq_cartoes_bmg_mais: Aposentados, pensionistas do INSS e servidores públicos em dia com o empréstimo pessoal Dinheiro Extra têm direito ao cartão de crédito Bmg Mais!
+      faq_cartoes_corithians_bmg: Com o Corinthians Bmg você tem tudo o que precisa
+      faq_hint_cartoes: Mastercard® Surpreenda é o programa de benefícios da Mastercard, que lhe dá 1 ponto a cada compra realizada com seu cartão de débito, crédito ou pré-pago, independente do valor.
+      faq_cartao_consignado_beneficios: Olha quantas vantagens o Cartão de Crédito Consignado Benefício tem pra você
+      hint_cartao_multi: Receba seu benefício no Bmg e aproveite!
+    url:
+      cartao_sem_anuidade: bancobmg.com.br/conta-digital/cartao-sem-anuidade.htm
+      surpreenda: surpreenda.naotempreco.com.br
+      consignado: bancobmg.com.br/cartao/credito/consignado.htm
+      ver_regulamento: bancobmg.com.br/cartoes/descontos-em-farmacia
+      vasco: bancobmg.com.br/vasco/
+      galo: bancobmg.com.br/galo/
+      vozao: bancobmg.com.br/vozao/
+      atendimento_presencial: bancobmg.com.br/atendimento/atendimento-presencial.htm
+      multi: bancobmg.com.br/cartoes/multi.htm
+      barcelona: bancobmg.com.br/conta-digital/cartao-barcelona
+      atendimento_presencial: bancobmg.com.br/atendimento/atendimento-presencial.htm
+      cartao_bmg_beneficio: bancobmg.com.br/cartao/credito/consignado-beneficio/
+      saiba_mais: bancobmg.com.br/cartoes/mais.htm
+      saber_mais_corinthians_bmg: bancobmg.com.br/corinthians
+      url_whatsapp: api.whatsapp.com/send?phone=551130033955&text=%23QueroCartaoBeneficio
+
+  novidades_bmg:
+    mensagem:
+      novidades_bmg: Aqui tem sempre uma novidade pra você!
+      saque_aniversario_fgts: Antecipação Saque Aniversário FGTS é o crédito para pessoas que possuem saldo no FGTS e que aderiram ao Saque-Aniversário.
+      open_finance: Open Banking agora é Open Finance
+      bmg_chip: Quem não gosta de ficar no Whats com os amigos, postar fotos nas redes sociais e ligar pra alguém especial? Eu adoro.
+      desconto_farmacia: Aqui no Bmg você tem desconto em compras presenciais nas redes Drogaria São Paulo e Drogarias Pacheco!
+      conhecer_cartao_bmg: Nossos cartões contam com os melhores benefícios do mercado!
+      cadeira_cativa_arena_mrv: Torcedor do Galo, pode ajudar com a construção do estádio do MRV comprando uma cadeira cativa com lugar garantido por 15 anos.
+      socio_torcedor_galo: Sócio-Torcedor no Galo Bmg? Agora você tem.
+      fala_duda: Se assim como eu, você gosta de estar atualizado sobre o mundo digital, finanças e produtos, se inscreva no meu canal!
+      vozao_bmg: Com o Vozão Bmg você tem tudo o que precisa
+    url:
+      whatsapp: api.whatsapp.com
+      perguntas_frequentes: bancobmg.com.br/emprestimo/antecipacao-saque-aniversario-fgts/
+      aproveitar_beneficios: bancobmg.com.br/conta-digital.htm
+      saber_mais_open_finance: bancobmg.com.br/open-banking/
+      conhecer_planos_pre_pagos: bancobmg.com.br/conta-digital/clube-de-vantagens/plano-bmg-chip/plano-pre-pago/
+      veja_regulamento: bancobmg.com.br/cartoes/descontos-em-farmacia/
+      abrir_conta_galo_bmg: bancobmg.com.br/galo/
+      tire_suas_duvidas_galo_bmg: arenamrv.com.br
+      saber_mais_galo_bmg: galonaveia.atletico.com.br/home
+      tire_suas_duvidas_socio_galo: galonaveia.atletico.com.br/faq
+      loja_galo: lojadogalo.com.br
+      fala_duda: https://www.youtube.com/@faladuda3845
+      galo: bancobmg.com.br/galo/
+
+  conta_digital:
+    mensagem:
+      conhecer_beneficios: tenha acesso ao Pix saque e Pix troco, cartão virtual, saque pelo app e muitos outros benefícios
+      conhecer_beneficios_hint: Cashback no débito e no crédito
+      faq_conta_digital: Muito mais que gratuita, aqui no Bmg sua conta Digital é completa
+      menu_inicial: Olá, tenho algumas opções aqui, selecione uma delas e eu te ajudo
+    url:
+      faq_conta_digital: bancobmg.com.br/atendimento/perguntas-frequentes/conta-digital.htm
+
+  dicas_de_seguranca:
+    mensagem:
+      cuidado_senha: Atenção! Suas senhas e tokens são pessoais e intransferíveis
+      dicas_lgpd: A Lei Geral de Proteção de Dados (Lei nº. 13.709/2018) (“LGPD”) é uma lei federal que dispõe sobre o tratamento de dados pessoais
+      emprestimos_falsos: O Banco Bmg, Correspondentes e Lojas help! não solicitam adiantamentos para liberação de empréstimos e saques.
+      golpe_motoboy: O Banco Bmg, Lojas Help! e seus Correspondentes Bancários não realizam recolhimento de cartões de crédito e débito em sua residência
+      perda_ou_roubo: Perdeu ou roubaram seu celular? Sua linha de telefonia está fora do ar?
+      golpe_do_pix: Apesar de estar há poucos meses no mercado, já tem gente aproveitando o Pix para aplicar golpes na internet.
+      dicas_seguranca: Fique sempre de olho! A internet facilita nossa vida né, mas também nos deixa expostos a fraudes e golpes
+      fraude_boletos: Sabia que é muito comum a fraude em boletos bancários?
+      golpe_whatsapp: Como funciona o golpe do WhatsApp?
+      atualize_antivirus: O que é a fraude eletrônica por Rat Mobile?
+
+  emprestimos:
+    mensagem:
+      emprestimos_com_garantia: O Bmg oferece esse serviço em parceria com a Creditas onde você pode oferecer seu veículo, casa ou apartamento pra conseguir o crédito que precisa
+      emprestimo_consignado: O empréstimo consignado Bmg é exclusivo pra aposentados, pensionistas do INSS e servidores públicos
+      dinheiro_extra: Empréstimo Dinheiro Extra na mão em até 24 horas
+      emprestimo_cartao: Com o Empréstimo Pessoal no Cartão, você pode pagar as parcelas do seu empréstimo junto com a fatura do seu cartão de crédito
+      faq_emprestimos: Escolha abaixo sobre qual tipo de empréstimo você gostaria de saber mais
+      faq_cartao_consignado: O Bmg Card é um cartão consignado com taxas de juros muito mais baixas do que um cartão de crédito comum!
+      sobre_emprestimos: O que mais você gostaria de saber sobre empréstimos
+      consultar_contratos: Para acessar a segunda via do seu contrato é só seguir os passos abaixo
+      portabilidade_credito: Com a Portabilidade de Crédito você pode transferir seu empréstimo consignado de uma instituição financeira para a outra
+      faq_cartao_consignado_beneficios: Olha quantas vantagens o Cartão de Crédito Consignado Benefício tem pra você
+      faq_saque_fgts: Antecipação Saque Aniversário FGTS é o crédito para pessoas que possuem saldo
+      refinanciamento: Precisa de uma folga no orçamento? Simule e contrate um refinanciamento aqui pelo app Bmg
+    url:
+      credito_consignado: bancobmg.com.br/atendimento/perguntas-frequentes/cartao-de-credito-consignado-beneficio-bmg.htm
+      selecione_garantia: bancobmg.com.br/emprestimo/com-garantia/selecione-a-garantia/
+      emprestimo_garantia: bancobmg.com.br/emprestimo/com-garantia/
+      whatsapp: api.whatsapp.com
+      emprestimo_consignado: bancobmg.com.br/emprestimo/consignado.htm
+      whatsapp_cartao_consignado: api.whatsapp.com/send/?phone=551130033955&text=%23Cartao+Consignado+Beneficio+INSS+site&type=phone_number&app_absent=0
+      perguntas_frequentes_consignado: bancobmg.com.br/cartao/credito/consignado.htm
+      loja_help: bancobmg.com.br/atendimento/atendimento-presencial.htm
+      perguntas_frequentes_pessoal: bancobmg.com.br/emprestimo/pessoal.htm
+      consulta_contrato: bancobmg.com.br/consignado/consulta-de-contratos/etapas.htm#etapa-1-de-3
+      portabilidade_credito: bancobmg.com.br/emprestimo/portabilidade/credito/
+      emprestimo_pessoal: bancobmg.com.br/emprestimo/pessoal.htm
+      duvidas_sobre_emprestimo: bancobmg.com.br/atendimento/perguntas-frequentes/emprestimo-pessoal-novo.htm
+      whatsapp_saque_fgts: api.whatsapp.com/send/?phone=551140027007&text=%23FGTS+Banco+Bmg+-+Oferta+especial+Emprestimo+FGTS.+Clique+enviar+e+contrate+agora%21+%7C+ID_176%40297699&type=phone_number&app_absent=0
+      perguntas_frequentes_saque_fgts: bancobmg.com.br/emprestimo/antecipacao-saque-aniversario-fgts/
+      atendimento_presencial: bancobmg.com.br/atendimento/atendimento-presencial.htm
+      
+  faca_pix: 
+    mensagem:
+      faca_um_pix: Certo, o que você deseja saber sobre o Pix? 
+      informacoes_sobre_pix: Quais informações você quer saber sobre Pix?
+      o_que_e_pix: O Pix é uma forma rápida, fácil e segura de transferir dinheiro e fazer pagamentos entre pessoas, empresas e instituições financeiras.
+      como_fazer_pix: Para fazer um Pix você vai precisar de
+      qual_limite_pix: Dias de semana, finais de semana e feriados
+      informacoes_sobre_chave_pix: Quais informações você quer saber sobre Chave Pix?
+      o_que_e_chave_pix: A chave Pix é uma forma mais simples de identificar uma conta.
+      problemas_com_o_pix: Quais informações você quer saber sobre Pix?
+      pix_nao_caiu: Fez ou recebeu um Pix e ele não caiu na conta?
+      falar_com_bmg: Você pode falar com o Bmg de várias formas, dá uma olhada
+      reclamacoes: Se você já tentou contato através de todos os canais de relacionamento e o problema não foi resolvido, você pode abrir uma reclamação no site do Banco Central.
+      faq_fazer_portabilidade: Assim como na portabilidade de telefone, a portabilidade da chave Pix permite que você mude de banco, mas mantenha a mesma chave.
+      cadastrar_chave: Para cadastrar ou excluir uma chave Pix, você vai precisar
+    url:
+      saber_mais_sobre_pix: bancobmg.com.br/conta-digital/pix/
+      tire_suas_duvidas: bancobmg.com.br/atendimento/perguntas-frequentes/pix.htm
+      saber_mais: bancobmg.com.br/conta-digital/pix/
+      site_banco_central: bcb.gov.br/meubc/registrar_reclamacao
+
+  produtos_servico:
+    mensagem:
+      produtos_servico: O Bmg tem sempre os melhores produtos e serviços, confere só o que temos pra você
+      poupa_pra_mim: O Poupa pra Mim arredonda os centavos de todas as suas transações pra você começar a poupar sem perceber. Olha só um exemplo de como funciona
+      cashback: Cashback é o nosso programa de recompensas da conta digital que devolve uma parte do dinheiro de todas as compras feitas usando o cartão Bmg, seja no débito ou no crédito
+      plano_beneficios: A conta digital Bmg também conta com Planos de Benefícios exclusivos! Escolha o que mais te agrada e ganhe ainda mais cashback
+      seguro_fgts_protegido: O Seguro FGTS Protegido tem benefícios e sorteios mensais de até R$ 13.000 (com incidência de Imposto de Renda)
+      faq_loja_virtual_produtos_servicos: A Loja Virtual Bmg é um shopping de benefícios exclusivos para clientes da conta digital Bmg.
+      faq_investimentos_produtos_servicos: Os melhores rendimentos em renda
+      bmg_empresas: O Bmg Empresas é a conta PJ sem taxas, com tudo que você precisa
+      bmg_granito: A Granito é muito mais do que uma maquininha de pagamento, ela é um verdadeiro parceiro para o seu negócio
+      faq_conta_cartoes_de_time: Já pensou em ter uma Conta Digital completa, com vários benefícios e um cartão personalizado do seu time
+      faq_seguros_produtos_servicos: Segurança nos seus empréstimos, aqui no Bmg você tem!
+      faq_seguro_prestamista: Pague seus empréstimos com segurança, o Seguro Prestamista garante o pagamento das parcelas do empréstimo em caso de imprevistos.
+      faq_seguro_de_vida: Exclusivo para clientes Bmg Card, o seguro de vida PAPCard garante benefícios e tranquilidade pra você e pra sua família, com planos a partir de R$ 19,90 por mês.
+      faq_recarga_celular: Bora fazer uma recarga? Olha como é fácil
+      faq_encontrar_banco24horas: Precisando sacar e não sabe onde encontrar um caixa eletrônico?
+      faq_lojas_help: A help! oferece produtos e serviços para aposentados, pensionistas do INSS e servidores públicos. Precisa de ajuda? A gente te dá um help!
+    url:
+      poupa_pra_mim: bancobmg.com.br/conta-digital/poupa-pra-mim.htm
+      ver_regulamento: bancobmg.com.br/cartoes/descontos-em-farmacia
+      cartao_sem_anuidade: bancobmg.com.br/conta-digital/cartao-sem-anuidade.htm
+      surpreenda: surpreenda.naotempreco.com.br
+      consignado: bancobmg.com.br/cartao/credito/consignado.htm
+      cashback: bancobmg.com.br/conta-digital/cashback-volta-pra-mim.htm
+      clube_vantagens: bancobmg.com.br/conta-digital/clube-de-vantagens.htm
+      seguro_fgts: bancobmg.com.br/seguros/seguro-fgts/
+      investimentos: bancobmg.com.br/investimentos/renda-fixa/cdb.htm
+      mais_sobre_LCA: bancobmg.com.br/investimentos/renda-fixa/lca.htm
+      mais_sobre_LCI: bancobmg.com.br/investimentos/renda-fixa/lci.htm
+      mais_de_CDB_super_poup: bancobmg.com.br/investimentos/renda-fixa/cdb/superpoup.htm
+      bmg_empresas: bancobmg.com.br/bmg-empresas.htm
+      bmg_granito: granitopagamentos.com.br/sobre-nos/
+      whatsapp: whatsapp.com
+      url_saber_mais_seguro_prestamista: bancobmg.com.br/seguros/seguro-prestamista.htm
+      seguro_vida: bancobmg.com.br/seguros/seguro-vida.htm
+      encontrar_banco24horas: bancobmg.com.br/atendimento/caixas-eletronicos.htm
+      encontrar_lojas_help: help.com.br/buscar-loja.htm
+      saber_mais_lojas_help: help.com.br
+
+recarga_celular:
+  senha: 159357
+  numero_celular:  31985442851
+  numero_celular2:  92996285361
+  numero_formatado: (31) 9 8544-2851
+  numero_formatado2: (31) 98544-2851
+  operadora_vivo: VIVO
+  valor_5: R$ 5,00
+  valor_20: R$ 20,00
+  valor_7: R$ 7,00
+  cpf_ct1: 77641452973
+  cpf_ct02: 596.493.399-81
+  cpf_ct03: 982.632.051-07
+  cpf_ct04: 853.892.870-88
+  cpf_ct06: 873.800.085-79
+  cpf_ct07: 152.727.534-53
+  cpf_ct08: 988.942.730-32
+  cpf_ct09: 631.169.804-89
+  cpf_ct10: 766.673.861-79
+  cpf_ct11: 799.578.816-98
+  cpf_ct12: 534.138.429-60
+  cpf_ct13: 421.811.951-10
+  cpf_ct14: 623.220.560-06
+  cpf_ct15: 603.040.917-40
+  cpf_ct16: 591.310.048-49
+  cpf_ct17: 521.634.163-30
+  cpf_ct18: 441.404.461-88
+  tela_recarga_celular: Recarga de Celular
+  mensagem:
+    senha_invalida: Senha inválida. Tente novamente.
+    msg_saldo_insuficiente: Saldo insuficiente
+    nova_mensagem: Nova Mensagem
+    valor_limite: Sua recarga não foi efetivada, você atingiu o limite mensal de R$300 em recargas de celular
+pix:
+  senha: 159357
+  cpf_ct1: 17665691889
+  cpf_ct2: 99371989840
+  cpf_ct3: 93461992968
+  cpf_ct4: 92357135360
+  cpf_ct5: 83114488501
+  cpf_ct6: 94962317059
+  cpf_ct7: 43176795742
+  cpf_ct8: 22858170452
+  cpf_ct9: 95537289520
+  cpf_ct10: 13962478159
+  cpf_ct11: 54788732840
+  cpf_ct12: 75394611793
+  cpf_ct13: 56038999990
+  cpf_ct14: 10853031010
+  cpf_ct15: 87779934110
+  cpf_ct16: 85390433009
+  cpf_ct17: 27341359730
+  cpf_ct18: 80402676335
+  cpf_ct19: 71511901071
+  cpf_ct20: 53204232255
+  cpf_ct21: 52827870673
+  cpf_ct22: 25660315097
+  cpf_ct23: "01342852206"
+  cpf_ct24: "09536658798"
+  cpf_ct25: 98588351676
+  cpf_ct26: 59039404801
+  cpf_ct27: 92275987665
+  cpf_ct28: 51257699326
+  cpf_ct29: 22557655430
+  cpf_ct30: 99176515435
+  cpf_ct31: 18294483745
+  cpf_ct32: 93035196478
+  cpf_ct33: 15396432209
+  cpf_ct34: 63209113440
+  cpf_ct35: 89171548912
+  cpf_ct36: 47257028702
+  cpf_ct37: "09849841001"
+  cpf_ct38: 24409960172
+  cpf_ct39: 12873252383
+  cpf_ct40: "00390097187"
+  cpf_ct41: 50678355835
+  cpf_ct42: "02177704103"
+  cpf_ct43: 75767859779
+  cpf_ct44: "04777929361"
+  cpf_ct45: 49674195939
+  cpf_ct46: 35436275702
+  cpf_ct47: 53221416261
+  cpf_ct48: 88062600734
+  cpf_ct49: 38960035424
+  cpf_ct50: 46636722134
+  cpf_ct51: "09884558540"
+  cpf_ct52: "07045061579"
+  cpf_ct53: 72090164140
+  cpf_ct54: 55207977571
+  cpf_ct55: 17463906205
+  cpf_ct56: 75204458522
+  cpf_ct57: 32229032046
+  cpf_ct58: 83814105095
+  cpf_ct59: 92182167161
+  cpf_ct60: 75992563008
+  cpf_ct61: 80384326811
+  cpf_ct62: 57250788507
+  cpf_ct63: 21837877408
+  cpf_ct64: 52552919782
+  cpf_ct65: 20965947661
+  cpf_ct66: 89035355024
+  cpf_ct67: 52827870673
+  cpf_ct68: 98645569400
+  cpf_ct69: "03776520400"
+  cpf_ct70: 61944981705
+  cpf_ct71: 12563136610
+  cpf_ct72: 34254275633
+  cpf_ct73: 98889470283
+  cpf_ct74: 65966423300
+  cpf_ct75: 60636785904
+  cpf_ct76: 64835954416
+  cpf_ct77: 68146275826
+  cpf_ct78: 41055528130
+  cpf_ct79: 34269481099
+  cpf_ct80: 50604333315
+  cpf_ct81: 91557942382
+  cpf_ct82: "05777282458"
+  cpf_ct83: 99619573854
+  cpf_ct84: 93573168680
+  cpf_ct85: 80950682330
+  cpf_ct88: 75767859779
+  cpf_ct89: 74556952417
+  cpf_ct90: 11902064127
+  cpf_ct91: 81261297270
+  cpf_ct92: 35298558801
+  cpf_ct93: 19705030847
+  cpf_ct94: 60468115625
+  cpf_ct95: 59925620287
+  cpf_ct96: 39382509097
+  cpf_ct97: 43649874687
+  cpf_ct98: 89952087322
+  cpf_ct99: 83594886816
+  cpf_ct100: "08225403045"
+  cpf_ct101: 93932324900
+  cpf_ct102: 95551493997
+  cpf_ct103: 10622659715
+  cpf_ct104: 13415903648
+  cnpj_invalido: 09122123000175
+  chave_aleatoria: 5275b032-90c4-4e71-bf93-0e47b2a19a4d
+  chave_aleatoria_sem_formatacao: 5275b03290c44e71bf930e47b2a19a4d
+  chave_cpf: 856.147.242-14
+  chave_cpf2: 322.290.320-46
+  numero_celular_cpf: 92962853641
+  numero_celular_cod_pais: +55(63)995846063
+  chave_email_valido: btx2@uorak.com
+  cnpj_com_formatacao: 25.204.351/0001-45
+  cnpj_sem_formatacao: 25204351000145
+  copia_cola_sem_valor: "00020101021126580014br.gov.bcb.pix01364652083d-45f9-458f-98d8-aa3fe0c8b34a5204000053039865802BR5917ANA SANTOS CAMPOS6009SAO PAULO62070503***6304121F"
+  copia_cola_com_valor: "00020101021126580014br.gov.bcb.pix0136b19d5928-59a7-4d8b-9b77-be8919901e4152040000530398654042.005802BR5918ANA MOREIRA CAMPOS6009SAO PAULO62070503***6304B2B3"
+  copia_cola_dinamico_pago: "00020101021226990014br.gov.bcb.pix2577qrcode-h.pix.bancobmg.com.br/qrs1/v2/017NDpJh1Kctyu0nsodjbr88RSKBtlYYg7jNoK5652040000530398654041.005802BR5917MARIA SILVA SOUZA6009SAO PAULO62070503***63040E7E"
+  valor_pix_100: 100
+  valor_pix_15000: 15000
+  valor_pix_50000: 50000
+  email_invalido: teste@ teste.com.br
+  nome_valido: Joao Silva
+  nome_cliente: Joao Marques
+  carlos: carlos
+  leonardo: leonardo
+  maria: maria
+  mensagem:
+    cpf_ct47: 25204351000
+    cpf_ct47_cnpj: 145
+    agendamento_cancelado: Pronto! O agendamento do seu pagamento Pix foi cancelado
+    cpf_vinculado: Chave vinculada a outro CPF
+    senha_invalida: Senha inválida
+    dados_agendamento: Dados do agendamento
+    dados_transacao: Dados da transação
+    transacao_agendada_extrato: Agendada
+    erro_ao_cancelar_agendamento: Ocorreu um erro ao cancelar o agedamento de Pix
+    ajuda_valor_pix1: Um novo jeito de pagar e transferir
+    ajuda_valor_pix2: É pra todo mundo!
+    ajuda_valor_pix3: Como eu faço um Pix?
+    numero_invalido: Número inválido
+    voce_leu_qrcode: Você leu o QR Code de
+    titulo_tela_copia_e_cola: Cole o código do Pix que quer pagar
+    contato_sera_excluido: Contato será excluído
+    label_contato_pix_chaves: Selecione a chave para enviar
+    chave_pix_nao_encontrada: Não foi encontrada nenhuma chave Pix
+    verifique_dados: Verifique se os dados estão corretos e tente novamente
+    token_digitado_invalido: O Token digitado não é válido
+    massa_sem_chave: Você ainda não possui chaves em sua lista de contatos Pix
+    email_invalido: E-mail inválido
+    nao_excluir_contato: Não foi possível excluir esse contato
+    chave_pix_excluida: Chave Pix excluída com sucesso
+    chave_pix_cadastrada: Chave cadastrada no contato Pix
+    contato_pix_excluido: Contato excluído com sucesso
+    nao_podera_usar_chave: A partir de agora, você não poderá mais usar a chave
+    cliente_nathan_martins: Nathan Martins
+    cpf_nathan_martins: "CPF: ***.626.007-**"
+    banco_nathan_martins: "318 - Banco BMG S.A"
+    agencia_conta_nathan_martins: "Agência: 89 Conta: 111797912"
+    conta_bloqueada: Sua conta está bloqueada para realizar transações
+    texto_descricao: Teste 123
+    cadastre_gerencie_chaves: Cadastre e gerencie suas chaves Pix
+    ultima_transacao_nenhuma: Você não fez nenhuma transação pix recentemente
+    nao_existem_lancamentos: Não existem lançamentos
+    escolha_tipo_chave: Escolha qual tipo de chave você quer criar
+    qrcode_gerado_sucesso: QR code gerado com sucesso!
+    qrcode_copiado: Seu QR Code foi copiado!
+
+extrato:
+  cpf_ct: 926.878.375-47
+  cpf_ct01: 023.859.536-68
+  cpf_ct02: 149.456.151-44
+  cpf_ct03: 431.896.494-99
+  cpf_ct04: 926.878.375-47
+  cpf_ct05: 556.424.173-80
+  cpf_ct06: 589.985.982-21
+  cpf_ct07: 377.007.207-38
+  cpf_ct08: 411.798.466-72
+  cpf_ct09: 660.830.292-44
+  cpf_ct10: 122.695.289-56
+  cpf_ct11: 519.178.859-11
+  cpf_ct12: 868.483.995-15
+  cpf_ct13: 392.839.431-20
+  cpf_ct14: 692.316.300-59
+  cpf_ct15: 063.459.647-00
+  cpf_ct16: 847.798.569-30
+  cpf2_cvv: 865
+  cpf3: "02687461920"
+  cpf_dda: "05429420972"
+  senha: 159357
+  senha_cartao: 1593
+  pesquisar:
+    pix: PIX
+  mensagem:
+    lancamentos_futuros: Não existem lançamentos para o período selecionado
+    recarga_celular: Recarga De Celular
+    pagamento_pix: Pagamento Pix
+    valor_20: R$ 20,00
+
+pagamentos:
+  senha: 159357
+  cpf_ct1: "03776520400"
+  cpf_ct3: 69348016440
+  cpf_ct4: 84691911367
+  cpf_ct5: 61449608728
+  cpf_ct6: 17543606887
+  cpf_ct7: 43864612136
+  cpf_ct8: 17543606887
+  cpf_ct9: 94076454790
+  cpf_ct10: 47207748655
+  cpf_ct11: 68465594260
+  cpf_ct12: 94076454790
+  cpf_ct13: 13233808682
+  cpf_ct14: 64449276507
+  boleto_vencido: 32090072141078788050830010000021685060000026129
+  codigo_barra_consumo: 846300000003726300640018102633126366012132101267
+  boleto_vencido: 32090072141078788050830010000021685060000026129
+  conta_consumo: 858500000029670103852220730701222642820538293816   #NÃO PAGAR/NÃO QUEIMAR MASSA
+  mensagem:
+    saldo_insuficiente: O saldo disponível é insuficiente para o pagamento dessa conta hoje
+    boleto_vencido: Recebimento não permitido. Data limite para o pagamento foi ultrapassada!
+    data_agendamento_nao_util: Atenção
+    boleto_agendado:  Pronto! Boleto agendado
+    detalhes_pagou: Detalhes do que você pagou
+
+divide_conta:
+  cpf_ct01: 78082160896
+  senha: 159357
+  mensagem:
+    sem_contas_dividir: Você não tem contas divididas
+
+boletos:
+  senha: 159357
+  cpf_pj: 65018166100
+  cpf_ct03: 87190501355
+  cpf_ct04: 15910476688
+  cpf_ct05: 80324146140
+  cpf_ct06: 48942188605
+  cpf_ct07: 87190501355
+  cpf_ct08: 11007599804
+  cpf_ct09: 62228428604
+  cpf_ct10: 24657239600
+  cpf_ct11: 87190501355
+  cpf_ct12: 75767859779
+  cpf_ct13: 20885990960
+  cpf_ct14: 66135312863
+  cpf_ct15: 73187914519
+  cpf_ct16: 80047877898
+  cpf_ct17: 24363375434
+  cpf_ct18: 78168965302
+  cpf_ct19: 62228428604
+  codigo_barras_invalido: 31890.00502 50500.500900 00000.294447 5 9590000000
+  senha_errada: 123123
+  desconto_boleto: 10
+  valor_deposito: 10000
+  mensagem:
+    senha_invalida: Atenção!
+    codigo_barras_invalido: Código de barras inválido
+    conta_paga_sucesso: Sua conta foi paga com  sucesso!
+
+seguranca:
+  senha: 159357
+  cpf_ct001: 30394271483
+  cpf_ct002: 73273631813
+  cpf_ct003: 53068729300
+  cpf_ct004: 76213029680
+  cpf_ct005: 60141058404
+  cpf_ct006: 56163553802
+  cpf_ct007: 28415050143
+  cpf_ct008: 69964847742
+  cpf_ct009: 10646360710
+  cpf_ct010: 31279236515
+  cvv_ct010: 165
+  cpf_ct011: 98724785709
+  cpf_ct012: 72261990847
+  cpf_ct013: 80105059510
+  cpf_ct014: 87347890306
+  cvv_ct014: 147
+  cpf_ct015: 80041060563
+  cvv_ct015: 675
+  cpf_ct016: 80105059510
+  cpf_ct017: 69865001659
+  cvv_ct017: 252
+  cpf_ct018: 13605561098
+  cpf_ct019: 80105059510
+  cpf_ct020: 10646360710
+  cpf_ct021: 13605561098
+  cpf_ct022: '04243274223'
+  cpf_ct023: 54037078082
+  cvv_ct023: 404
+  cpf_ct024: 56039077700
+  cpf_ct025: 63370351943
+  cpf_ct026: 24789605833
+  cpf_ct027: 57059469109
+  cpf_ct028: 62683255160
+  cpf_ct029: 19376999002
+  cpf_ct030: 95113266000
+  cpf_ct031: '06669983450'
+  cep_3fator: 30315010
+  nome_mae_3fator: Ana
+  email_3fator: automacao@bmg.com.br
+  valor_650: "650.00"
+  mensagem:
+    cpf_invalido: inválido
+    erro_cadastro_senha: Erro ao cadastrar sua senha
+    mesma_senha: A senha deve ser a mesma criada anteriormente
+    senha_numeros_iguais: Deve conter ao menos dois números diferentes
+    texto_botao_vamos_comecar: Vamos começar
+    texto_botao_entendi: ENTENDI
+    esqueci_senha_prova_de_vida: Passar pela prova de vida;
+    esqueci_senha_info_cartoes: Validar informações do seu cartão (tenha ele em mãos);
+    esqueci_senha_info_sem_cartao: Caso não tenha cartão, vamos validar um código por sms ou e-mail.
+    primeiro_acesso_tirar_selfie: Tirar uma selfie (foto de rosto).
+    primeiro_acesso_codigo_sms: Inserir um código enviado via sms.
+    primeiro_acesso_cadastrar_senha: Cadastrar uma senha.
+    mesa_cliente_reprovado: Fizemos uma análise dos dados que você enviou e, infelizmente, não temos como abrir a sua conta neste momento.
+    mesa_cliente_pendente: Para continuar com a abertura de conta,  selecione por qual dispositivo deseja  receber o código de confirmação.
+
+
+cartao:
+  senha: 159357
+  senha_cartao: 1593
+  cpf_ct001: 642.386.673-28
+  cpf_ct002: 969.532.322-77
+  cpf_ct003: 744.959.842-68
+  cvv_ct003: 723
+  cpf_ct004: 045.298.817-92
+  cpf_ct005: 871.103.739-32
+  cpf_ct006: 431.951.093-36
+  cpf_ct007: 915.235.480-61
+  cpf_ct008: 248.848.939-56
+  cpf_ct009: 240.108.037-62
+  cpf_ct010: 876.751.055-83
+  cpf_ct011: 849.962.124-46
+  cpf_ct012: 746.669.811-52
+  cpf_ct013: 266.188.038-02
+  cpf_ct014: 202.117.305-48
+  cvv_ct014: 329
+  cpf_ct015: 296.357.252-21
+  cpf_ct016: 351.430.126-35
+  cpf_ct017: 189.718.755-69
+  cvv_ct017: 908
+  cpf_ct018: 593.689.350-25
+  cvv_ct018: 424
+  cpf_ct019: 790.257.618-28
+  cvv_ct019: 150
+  cpf_ct020: 686.308.691-35
+  cpf_ct021: 413.828.347-13
+  cpf_ct022: 892.564.461-46
+  cpf_ct023: 222.946.206-74
+  cpf_ct024: 806.015.823-65
+  cpf_ct025: 265.375.402-91
+  cpf_ct026: 762.928.122-60
+  cpf_ct027: 812.677.254-94
+  cpf_ct028: 343.056.991-50
+  cvv_incorreto: 111
+  mensagem:
+    alterar_senha_cartao: Agora, vamos criar a senha do seu cartão
+    criar_senha_4_digitos: Crie uma senha de 4 números
+    cvv_tentativas: Você tem mais
+    senha_invalida: Tem algo de errado com o número informado
+    senha_invalida_ajustar_limite: Senha inválida. Tente novamente.
+  cadastro_cartao_adicional:
+    nome_completo: Luiz André Paulo Farias
+    data_nascimento: 15/01/2004
+    cpf: 07669458208
+    numero_celular: 68999136046
+    email: luisfarias@qa.com.br
+    endereco_completo: R. Paul Bouthilier, 266 Casa Comiteco - Belo Horizonte/MG. CEP 30315-010
+
+transferencia:
+  valor_3fator: 65000
+  valor_3fator_655: 65500
+  agencia1: 89
+  conta1: 11131315
+  digito1: 6
+
+database_var:
+  nome_do_host: "exaccdh01-scan.bancobmg.com.br"
+  base_de_dados: "dbhmg43"
+  usuario: "u_abp001"
+  palavra_passe: "HI8pjhkVr"
+  tables:
+    tbl_token: TOKVALCHVPIX_TOK_RED
+    tbl_abt: ABP001.ABT155_TOK_VAL_CHV_PIX
+    tbl_chv: TOKVALCHVPIX_CHV
+    tbl_val: TOKVALCHVPIX_STS

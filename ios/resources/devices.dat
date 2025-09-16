@@ -1,0 +1,55 @@
+[device1]
+tags=device1
+platformName=ios
+deviceName=iPhone 15
+platformVersion=17
+
+[device2]
+tags=device2
+platformName=ios
+deviceName=iPhone 15 Pro Max
+platformVersion=17
+
+[device3]
+tags=device3
+platformName=ios
+deviceName=iPhone 14 Plus
+platformVersion=16  
+
+[device4]
+tags=device4
+platformName=ios
+deviceName=iPhone 14 Pro Max
+platformVersion=16
+
+[device5]
+tags=device5
+platformName=ios
+deviceName=iPhone 14 Pro
+platformVersion=16
+
+[device6]
+tags=device6
+platformName=ios
+deviceName=iPhone XS
+platformVersion=15
+ 
+[device7]
+tags=device7
+platformName=ios
+deviceName=iPhone 13
+platformVersion=15
+ 
+[device8]
+tags=device8
+platformName=ios
+deviceName=iPhone XS
+platformVersion=14
+
+ 
+[device9]
+tags=device9
+platformName=ios
+deviceName=iPhone XR
+platformVersion=15
+ 

@@ -1,0 +1,80 @@
+api:
+  boleto_deposito:
+    endpoint: http://wsih/GBDP001/api/boleto
+    auth: Basic dGhpYWdvLm9yZmFubzp4VXoxTkJKZnVZb3g=
+    logradouro: Rua Wilson Cunha, 10
+    bairro: São Jorge
+    cidade: Uberlândia
+    uf: MG
+    cep: 38410196
+    nome: Felipe Santos Alves
+    produto: 8734
+
+  fatura_cartao:
+    endpoint: https://apisandbox.bancobmg.com.br:8443/v1/pagamento/parcerias/boletos
+    auth: Basic dGhpYWdvLm9yZmFubzp4VXoxTkJKZnVYb3g=
+    aplicacao: Autoban
+    logradouro: R PROFESSOR NELSON DE SENA
+    bairro: AEROPORTO
+    cidade: BELO HORIZONTE
+    uf: MG
+    cep: 31270660
+    nome: BRUNO NOGUEIRA ANDRADE
+    codigo_banco: 318
+    codigo_convenio: 550500333
+    seu_numero: 0
+    especie: Cartao_de_credito
+    qtd_dias_baixa: 30
+    InstrucaoBoleto: TESTE CONSULTA CIP BBF
+    IdentificacaoTituloEmpresa: 61186680000174
+    tipo_multa: Isenta
+    tipo_juros: Isento
+    tipo_desconto: Isento
+    tipo_protesto: NaoProtestar
+    tipo_autorizacao_recebimento: Parcial
+    qtd_parciais: 1
+    tipo_valor_percentual_recebimento: Valor
+    valor_percentual_minimo_recebimento: 10.00
+    valor_percentual_maximo_recebimento: 10000.00
+    tipo_sacador_avalista: Isento_N_Informado
+
+  boleto_cobranca:
+    endpoint: https://apisandbox.bancobmg.com.br:8443/v1/pagamento/parcerias/boletos
+    auth: Basic dGhpYWdvLm9yZmFubzp4VXoxTkJKZnVYb3g=
+    aplicacao: CobrancaPropria
+    logradouro: R CRUZ ALTA
+    bairro: CIDADE DA ESPERANCA
+    cidade: NATAL
+    uf: RN
+    cep: 59071430
+    nome: HILTON BERNARDO DOS SANTOS
+    codigo_banco: 318
+    codigo_convenio: 50701021
+    seu_numero: "09030921"
+    especie: DM_Duplicata_Mercantil
+    qtd_dias_baixa: 30
+    InstrucaoBoleto: "oxima fatura. Sr. Caixa, nao receber apos dez dias do vencimento.  NAO ACEITAR PAGAMENTO EM CHEQUE."
+    IdentificacaoTituloEmpresa: "61186680000174"
+    percentual_multa: 10.00
+    percentual_multa_isenta: 0
+    qtd_dias_multa: 10
+    tipo_juros: Isento
+    tipo_desconto: Isento
+    tipo_multa: Isenta
+    tipo_desconto_percentual: Valor_Fixo_ate_a_data_informada
+    tipo_protesto: NaoProtestar
+    tipo_autorizacao_recebimento: ConformeRegistro
+    qtd_parciais: 4
+    tipo_valor_percentual_recebimento: Valor
+    valor_percentual_minimo_recebimento: 0.01
+    valor_percentual_maximo_recebimento: 1000.00
+    tipo_sacador_avalista: Isento_N_Informado
+
+  consulta_cartao:
+    endpoint: https://apisandbox.bancobmg.com.br:8443/v1/conta/
+
+  cadastrar_cartao:
+    endpoint: http://wsih/DMP002/api/Cartao/cadastrar-cartao
+    valor_limite_para_credito: 250
+    valor_limite_para_debito: 0
+    id_origem_solicitacao: 5

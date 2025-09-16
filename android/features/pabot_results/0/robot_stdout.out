@@ -1,0 +1,18 @@
+==============================================================================
+Pixe2E                                                                        
+==============================================================================
+CT14 - Cria e Exclui chave Número de celular                          | Ambiente: qa
+23/05/2024 - 17:17:28
+device1
+12.0
+Samsung Galaxy S22 Ultra
+Cadastre e gerencie
+11999476688
++5511999476688
+| FAIL |
+Element locator 'xpath=//android.view.ViewGroup[@content-desc="Excluir chave"]/android.view.ViewGroup/android.widget.TextView' did not match any elements after 1 minute
+------------------------------------------------------------------------------
+Pixe2E                                                                | FAIL |
+1 test, 0 passed, 1 failed
+==============================================================================
+Output:  /Users/thiago.campos/Documents/Projeto-BMG-Azure/cnmb-qa-automacao/android/features/pabot_results/0/output.xml

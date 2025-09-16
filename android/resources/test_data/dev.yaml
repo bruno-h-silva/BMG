@@ -1,0 +1,37 @@
+ 
+###################### MASSAS DE QA ###########################################
+login:
+    name: login_valido
+    cpf: 841.324.244-48
+    senha: 159357
+    cpf_token: 683.510.445-71
+    token: 444444
+    CVV: 152
+    cpf_invalido: 381.930.830-07
+    senha_invalida: 123456
+    mensagem:
+      logar_com_sucesso: Olá   
+      cpf_invalido: CPF Inválido
+      senha_invalida: Senha Inválida
+      cpf_ou_senha_invalido: CPF ou senha inválidos. Tente novamente. 
+      token_com_sucesso: Validação realizada com Sucesso
+      
+onboarding:
+    name: cadastro_valido
+    cpf: 373.334.370-00
+    email: aline.marra@bancobmg.com.br
+    token_valido: 4
+    token_invalido: 5
+    cpf_invalido: 381.930.830-07
+    email_invalido: XYZ@bancobmg.com
+    token_invalido: 0
+    url: 
+      url_banco_central: bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolução&numero=2025.
+    mensagem: 
+      digite_seu_celular: Digite seu celular
+      cpf_invalido: CPF Inválido
+      pq_inf_cpf_email_cel: Por que informar o CPF, número de celular, CEP, porque enviar foto documento e selfie?
+      reenvio_do_código: Reenvio do código
+      informe_seu_email: Informe seu e-mail
+ 
+ #################################################################

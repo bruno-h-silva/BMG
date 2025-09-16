@@ -1,0 +1,49 @@
+userName: ${USER_NAME_BS}
+accessKey: ${ACCESS_KEY_BS}
+framework: robot
+app:
+platforms:
+  - platformName: android
+    deviceName: Samsung Galaxy S22 Ultra
+    platformVersion: 12.0
+  - platformName: android
+    deviceName: Google Pixel 7 Pro
+    platformVersion: 13.0
+  - platformName: android
+    deviceName: OnePlus 9
+    platformVersion: 11.0
+  - platformName: android
+    deviceName: Samsung Galaxy A10
+    platformVersion: 9.0
+  - platformName: android
+    deviceName: Motorola Moto G9 Play
+    platformVersion: 10.0
+  - platformName: android
+    deviceName: Xiaomi Redmi Note 11
+    platformVersion: 11.0
+  - platformName: android
+    deviceName: Google Pixel 3
+    platformVersion: 9.0
+  - platformName: android
+    deviceName: Samsung Galaxy Tab S8
+    platformVersion: 12.0
+  - platformName: android
+    deviceName: Motorola Moto X 2nd Gen
+    platformVersion: 5.0
+  - platformName: android
+    deviceName: Huawei P30
+    platformVersion: 9.0
+# browserstackLocal: true
+buildName: meubmg-build
+projectName: Meu BMG
+buildIdentifier: ${BUILD_NUMBER}
+debug: true
+# networkLogs: true
+interactiveDebugging: true
+# parallelsPerPlatform: 1
+enablePasscode: true
+browserstackLocal: false
+networkLogs: false
+CUSTOM_TAG_1: "You can set a custom Build Tag here"
+testObservability: true
+browserstackAutomation: false
